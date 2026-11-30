@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "stocks": [
     {
       "id": "electrolux",
@@ -774,6 +774,10 @@
         {
           "date": "2026-11-25",
           "text": "IBM, Fermilab och Nvidia presenterade 16 november planer på en gemensam plattform för att ta fram modulära kvantdatorer för fysikforskning, och 20 november blev IBM:s och Red Hats säkerhetserbjudande Lightwell tillgängligt via Microsofts molnmarknadsplats. Aktien stängde på 224,44 USD den 20 november, ned drygt 9 % på en vecka och cirka 31 % från toppen i juni. Flera advokatbyråer säger att de utreder IBM:s information om säljpipelinen. Inga nya riktkurser; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Aktien steg fem dagar i rad och stängde på 248,08 USD den 27 november (+1,9 % den dagen), totalt knappt 11 % upp. Därmed är hela fallet veckan innan, ned till 224,44 USD, återtaget. Inget enskilt besked förklarar uppgången och inga nya riktkurser har kommit i november. Hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -787,10 +791,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "GuruFocus – JPMorgan höjer IBM till 269 USD",
-          "url": "https://www.gurufocus.com/news/9135940/ibm-stock-target-price-raised-to-269-by-jpmorgan"
-        },
         {
           "title": "Investing.com – BMO höjer IBM till 265 USD",
           "url": "https://www.investing.com/news/analyst-ratings/bmo-raises-ibm-stock-price-target-to-265-on-software-outlook-93CH-4966820"
@@ -818,6 +818,10 @@
         {
           "title": "24/7 Wall St – IBM har fallit mer än 30 % från junitoppen (22 nov 2026)",
           "url": "https://247wallst.com/investing/2026/11/22/ibm-has-fallen-more-than-30-from-its-june-high-but-1000-from-five-years-ago-is-still-worth-more-than-2200/"
+        },
+        {
+          "title": "Trefis – IBM stiger 11 % på fem dagar (28 nov 2026)",
+          "url": "https://trefis.com/stock/ibm/articles/629568/international-business-machines-stock-climbs-11-on-a-5-day-winning-streak/2026-11-28"
         }
       ]
     },
@@ -1892,6 +1896,10 @@
         {
           "date": "2026-11-23",
           "text": "Blekinge tingsrätt dömde den 19 november Volvo Personvagnar att betala 23,2 MSEK i företagsbot för arbetsmiljöbrott efter en klämolycka i Olofströmsfabriken i januari 2025. Bolaget hade redan i oktober godtagit åklagarens krav, så domen formaliserar det. Beloppet är litet i förhållande till bolaget; hållningen står kvar som negativ med hög risk."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Volvo Cars har börjat testa Hexagons humanoida robotar i fabriken i Gent, med målet att använda dem i ordinarie produktion från mitten av 2027 (26 nov). Det är ett litet steg för automatiseringen och påverkar inte bilden på kort sikt. Försäljningen för tremånadersperioden till och med november väntas i början av december. Hållningen står kvar som negativ."
         }
       ],
       "links": [
@@ -1905,10 +1913,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "EFN – Citi kapar Volvo Cars igen",
-          "url": "https://efn.se/citi-kapar-volvo-cars-igen-satter-marknadens-lagsta-riktkurs"
-        },
         {
           "title": "Carup – Volvo Cars dementerar nyemission (12 nov 2026)",
           "url": "https://carup.se/volvo-cars-dementerar-nyemission-inga-forberedelser-pagar/"
@@ -1936,6 +1940,10 @@
         {
           "title": "Börsvärlden – Volvo Cars får företagsbot på 23 miljoner",
           "url": "https://borsvarlden.com/artiklar/volvo-cars-far-foretagsbot-pa-23-miljoner-efter-allvarlig-arbetsplatsolycka"
+        },
+        {
+          "title": "Börsvärlden – Volvo Cars",
+          "url": "https://borsvarlden.com/Foretagsinfo/volvo-cars"
         }
       ]
     },
@@ -2458,6 +2466,10 @@
       ],
       "events": [
         {
+          "date": "2026-12-10",
+          "label": "Förhandling i Delaware om att avvisa aktieägarstämningen kring statens ägarandel"
+        },
+        {
           "date": "",
           "label": "Q4-rapport 2026 (väntas i slutet av januari, datum ej bekräftat)"
         }
@@ -2468,7 +2480,7 @@
         "avgTargetNote": "Snitt av de 11 riktkurserna som listas här. Konsensus enligt 24/7 Wall St: 90,65 USD (49 analytiker); TradingKey anger 91,99 USD (spann 63–160).",
         "targets": [
           {
-            "date": "",
+            "date": "2026-11-17",
             "bank": "KeyBanc",
             "rating": "Köp (Overweight)",
             "target": 140
@@ -2571,6 +2583,10 @@
         {
           "date": "2026-11-25",
           "text": "Aktien steg till cirka 59,66 USD den 23 november när chipsektorn lyfte, men föll 8,1 % till 54,80 USD den 24 november. Motley Fool pekar på att uppgången i sektorn vände, att Intel sagt lite om sin första 18A-P-kund, att foundry-enheten förlorade 1,85 mdr USD förra kvartalet och att CFO:n antytt att det fria kassaflödet knappast blir positivt nästa år. KeyBanc sänkte riktkursen från 155 till 140 USD men behöll köp. Konsensus för vinst per aktie i Q4 har sänkts från 0,44 till 0,25 USD på 30 dagar. Q4-rapportens datum är fortfarande inte bekräftat. Hållningen står kvar som neutral med hög risk."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Aktien återhämtade sig och stängde på 57,40 USD den 27 november (+5,4 % under en halvdag), en uppgång på knappt 12 % under veckan men fortfarande cirka 13 % ned i november. Lyftet drevs av chipsektorn. Den 10 december prövar en domstol i Delaware yrkandena om att avvisa en aktieägarstämning som gäller statens ägarandel (cirka 275 miljoner aktier, runt 10 %, mot 8,9 mdr USD i bidrag). Rättelse: KeyBancs sänkning från 155 till 140 USD kom 17 november och hade inget med kursfallet 24 november att göra. Hållningen står kvar som neutral med hög risk."
         }
       ],
       "links": [
@@ -2580,14 +2596,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "Trefis – vad hände med Intel-aktien (6 nov)",
-          "url": "https://www.trefis.com/stock/intc/articles/623356/what-just-happened-to-intel-stock/2026-11-06"
-        },
-        {
-          "title": "Heygotrade – Intel-aktien 10 nov",
-          "url": "https://www.heygotrade.com/en/news/intel-intc-stock-news-november-10-2026/"
-        },
         {
           "title": "TradingKey – Intel market movers (10 nov)",
           "url": "https://www.tradingkey.com/news/market-movers/262299231-market-movers-intc-20261110"
@@ -2611,6 +2619,14 @@
         {
           "title": "24/7 Wall St – KeyBanc upprepar köp på Intel (24 nov 2026)",
           "url": "https://247wallst.com/investing/2026/11/24/intel-has-plummeted-30-over-30-days-this-pro-analyst-reiterated-his-buy-status-predicting-133-gains/"
+        },
+        {
+          "title": "FinanceFeeds – Intel-aktien efter veckan (29 nov 2026)",
+          "url": "https://financefeeds.com/intel-intc-stock-57-sunday-week-ahead-down-12-7-percent-in-november-bull-62-bear-51/"
+        },
+        {
+          "title": "Journal Arta – Intel inför förhandlingen 10 dec (28 nov 2026)",
+          "url": "https://journalarta.com/en/2026/11/28/intel-stock-jumps-more-than-5-as-chipmakers-rally-ahead-of-dec-10-hearing/"
         }
       ]
     }
