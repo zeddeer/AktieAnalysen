@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "stocks": [
     {
       "id": "electrolux",
@@ -778,6 +778,10 @@
         {
           "date": "2026-11-30",
           "text": "Aktien steg fem dagar i rad och stängde på 248,08 USD den 27 november (+1,9 % den dagen), totalt knappt 11 % upp. Därmed är hela fallet veckan innan, ned till 224,44 USD, återtaget. Inget enskilt besked förklarar uppgången och inga nya riktkurser har kommit i november. Hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Enligt Rest of World (återgivet av HR Katha 1 dec) har IBM gett en del amerikanska konsulter på H-1B-visum tre veckor att välja mellan att flytta till ett kontor utomlands eller sluta med tre månaders avgångsvederlag; sista arbetsdag blir 31 december. Det följer på att IBM slutat sponsra visum och gröna kort för de flesta konsultroller. Hur många som berörs uppges inte. Det är en del av kostnadsjusteringen i Consulting och ändrar inte bilden; hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -791,10 +795,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "Investing.com – BMO höjer IBM till 265 USD",
-          "url": "https://www.investing.com/news/analyst-ratings/bmo-raises-ibm-stock-price-target-to-265-on-software-outlook-93CH-4966820"
-        },
         {
           "title": "Benzinga – analytiker höjer IBM efter Q3 (2026-10-22)",
           "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62541796/these-analysts-boost-their-forecasts-on-ibm-following-upbeat-q3-results"
@@ -822,6 +822,10 @@
         {
           "title": "Trefis – IBM stiger 11 % på fem dagar (28 nov 2026)",
           "url": "https://trefis.com/stock/ibm/articles/629568/international-business-machines-stock-climbs-11-on-a-5-day-winning-streak/2026-11-28"
+        },
+        {
+          "title": "HR Katha – IBM ger H-1B-anställda till 31 dec att flytta eller sluta (1 dec 2026)",
+          "url": "https://hrkatha.com/news/ibm-gives-h-1b-employees-until-31-dec-to-relocate-or-leave-with-three-months-severance"
         }
       ]
     },
