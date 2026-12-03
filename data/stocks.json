@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "stocks": [
     {
       "id": "electrolux",
@@ -99,6 +99,12 @@
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (6 nov 2026)",
         "targets": [
           {
+            "date": "",
+            "bank": "JPMorgan",
+            "rating": "Neutral",
+            "target": 35.5
+          },
+          {
             "date": "2026-11-11",
             "bank": "Goldman Sachs",
             "rating": "Neutral",
@@ -186,6 +192,10 @@
         {
           "date": "2026-11-13",
           "text": "M&G har ökat sitt innehav till 4,93 % av kapitalet och 3,97 % av rösterna enligt en flaggning den 10 november. Ingen ny riktkurs utöver Goldman Sachs 32 kr (neutral). Hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "JPMorgan höjer riktkursen från 34 till 35,50 kr med upprepad neutral (visas som dagens ändring på Börskollen 3 dec). AlphaValue/Baader Europe höjde samtidigt till köp (1 dec, enligt MarketScreener), utan angiven riktkurs. Två positiva justeringar, men konsensus är fortsatt neutral och hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -203,6 +213,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Ad-hoc-news – AlphaValue/Baader höjer Electrolux till köp (2 dec 2026)",
+          "url": "https://ad-hoc-news.de/boerse/news/nebenwerte/electrolux-stock-gets-buy-rating-from-alphavalue-baader-europe/70574159"
+        },
         {
           "title": "Electrolux och Midea ingår partnerskap i Nordamerika (MFN)",
           "url": "https://mfn.se/cis/a/electrolux/electrolux-group-och-midea-group-ingar-ett-starkt-kompletterande-langsiktigt-strategiskt-partnerskap-i-nordamerika-i-syfte-att-accelerera-lonsam-tillvaxt-och-starka-innovation-62c3f5a6"
@@ -230,10 +244,6 @@
         {
           "title": "Börskollen – dagens köp- och säljråd 11 nov 2026",
           "url": "https://www.borskollen.se/nyheter/27/lista-dagens-kop-och-saljrad-fran-analytikerna-1794402003"
-        },
-        {
-          "title": "Börsvärlden – Electrolux",
-          "url": "https://borsvarlden.com/Foretagsinfo/electrolux"
         }
       ]
     },
@@ -361,6 +371,10 @@
         {
           "date": "2026-10-13",
           "text": "Första analysen. Utgångsläge positiv: marginalerna håller trots fallande försäljning och aktien har kommit ner kraftigt. Q3-orderomvandlingen avgör."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Ledningsförändringar (1 dec): Stéphanie Praloran, i dag chef för affärsområdet Infrastructure i Fagerhult Group, blir chef för Laundry från 11 januari 2027. Tillförordnade Laundry-chefen Francesco Maso tar 1 mars 2027 över Beverage & Food Preparation efter Philippe Zavattiero, som går i pension efter nästan 25 år. Laundry är den del som växer, så en extern rekrytering dit är värd att följa, men det ändrar inte case:t. Hållningen står kvar som positiv."
         }
       ],
       "links": [
@@ -378,6 +392,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Electrolux Professional – Management changes (1 dec 2026)",
+          "url": "https://www.electroluxprofessionalgroup.com/en/management-changes-in-electrolux-professional-group/"
+        },
         {
           "title": "Electrolux Professional – delårsrapport Q3 2026 (Inderes)",
           "url": "https://www.inderes.fi/en/releases/electrolux-professional-ab-interim-report-q3-2026"
@@ -1131,6 +1149,10 @@
         {
           "date": "2026-12-18",
           "label": "FDA:s måldatum för Oclaiz (CAM2029) mot akromegali"
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Tas in i Stoxx Europe 600 (indexombalansering)"
         }
       ],
       "analysts": {
@@ -1138,6 +1160,12 @@
         "avgTarget": 868.8,
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (6 nov, efter Nordeas och DNB Carnegies höjningar). Alla registrerade rekommendationer är köp.",
         "targets": [
+          {
+            "date": "2026-12-03",
+            "bank": "Nordea",
+            "rating": "Köp",
+            "target": 960
+          },
           {
             "date": "2026-11-17",
             "bank": "Danske Bank",
@@ -1224,6 +1252,10 @@
         {
           "date": "2026-11-13",
           "text": "Kompletterande: även Danske Bank höjde riktkursen efter Q3, från 750 till 810 kr (köp), den 6 november. Camurus presenterade på Stifel Healthcare Conference 11 november. Inget som ändrar den positiva hållningen; FDA-beslutet 18 december är nästa stora händelse."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Nordea sänkte riktkursen marginellt från 965 till 960 kr med upprepad köp (3 dec). Banken sänker prognosen för produktintäkterna 2027 med 8 % på grund av en senare amerikansk lansering av CAM2029 och lägre väntad intäkt per Buvidal-patient, och högre investeringar tynger resultatet 2027–2028; effekten på det långsiktiga värdet bedöms som liten. Nordea ser samtidigt uppsida inom opioidberoende och i fetmasamarbetet med Eli Lilly. Camurus tas dessutom in i Stoxx Europe 600 vid ombalanseringen 21 december (2 dec), vilket kan ge indexköp. Hållningen står kvar som positiv; FDA-beslutet 18 december är fortsatt den stora risken."
         }
       ],
       "links": [
@@ -1241,6 +1273,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "Börsvärlden – Camurus tar plats i Stoxx Europe 600 (2 dec 2026)",
+          "url": "https://borsvarlden.com/artiklar/camurus-tar-plats-i-stoxx-europe-600-zealand-pharma-och-tomra-aker-ur"
+        },
+        {
+          "title": "Börsvärlden – Nordea sänker riktkursen för Camurus marginellt (3 dec 2026)",
+          "url": "https://borsvarlden.com/artiklar/nordea-upprepar-kop-for-camurus-sanker-riktkursen-marginellt"
+        },
         {
           "title": "Placera – Danske Bank ser 25–30 % uppsida vid positiv SORENTO-data (17 nov 2026)",
           "url": "https://www.placera.se/telegram/camurus-danske-bank-ser-mojlig-kursuppgang-25-30-vid-positiv-data-20261117"
@@ -1264,14 +1304,6 @@
         {
           "title": "Börskollen – Camurus nyheter (Nordea och DNB Carnegie höjer, 6 nov 2026)",
           "url": "https://www.borskollen.se/aktie/camurus/nyheter"
-        },
-        {
-          "title": "Camurus delårsrapport Q3 2026 (Inderes)",
-          "url": "https://www.inderes.fi/en/releases/camurus-ab-camurus-interim-report-third-quarter-2026"
-        },
-        {
-          "title": "Oczyesa godkänt i Kanada, USA-besked i december (Hurbra)",
-          "url": "https://hurbra.se/camurus-oczyesa-godkant-kanada-2026/"
         }
       ]
     },
@@ -1375,6 +1407,12 @@
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (spann 78–145 kr)",
         "targets": [
           {
+            "date": "2026-12-02",
+            "bank": "Citi",
+            "rating": "Köp",
+            "target": 125
+          },
+          {
             "date": "2026-11-03",
             "bank": "Pareto Securities",
             "rating": "Behåll",
@@ -1466,6 +1504,10 @@
         {
           "date": "2026-11-13",
           "text": "NCC lämnar bygget av SSAB:s nya stålverk i Luleå under nästa år, efter att parterna inte enats om nästa fas och riskfördelningen (12 nov). Kontraktsvärde och effekt på tidplanen har inte redovisats. Det ökar osäkerheten kring det stora omställningsprojektet men ändrar inte hållningen (neutral)."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Citi höjde riktkursen från 120 till 125 kr med upprepad köp (2 dec), när aktien stod i 96,28 kr. Banken räknar med fasta stålpriser under vintern och början av 2027, pekar på att spotpriset på grovplåt i USA stigit cirka 10 % under Q4 – vilket kan få SSAB Americas att slå sin guidning – och höjer EBITDA-prognoserna för 2027–2028 med tvåsiffriga procenttal. Värderingen anges till 4,9 gånger väntad EBITDA 2027, och Citi räknar med att nettokassan vänds till nettoskuld 2028 när Luleåbygget tar fart. Arctic Securities har också lagt SSAB i sin modellportfölj för december. Starkare prisbild på kort sikt, men investeringsrisken i Luleå består; hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -1483,6 +1525,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Börsvärlden – Citi höjer riktkursen för SSAB till 125 kr (2 dec 2026)",
+          "url": "https://borsvarlden.com/artiklar/citi-hojer-riktkursen-for-ssab-till-125-kronor-ser-starkare-prisutsikter"
+        },
         {
           "title": "Börsvärlden – SSAB tecknar ny kreditfacilitet på 800 MEUR (12 nov 2026)",
           "url": "https://borsvarlden.com/artiklar/ssab-tecknar-ny-kreditfacilitet-pa-800-miljoner-euro"
@@ -1510,10 +1556,6 @@
         {
           "title": "SSAB – Q2 2026 report (PDF)",
           "url": "https://www.ssab.com/-/media/files/company/investors/interim-reports/2026/ssab-q2-2026-report_eng_f.pdf?m=20260722051929"
-        },
-        {
-          "title": "Metal Supply – NCC lämnar SSAB-bygget",
-          "url": "https://metal-supply.se/article/view/1256478/nytt_bakslag_i_ssabs_miljardbygge_ncc_lamnar"
         }
       ]
     },
@@ -1610,6 +1652,26 @@
         {
           "date": "2026-12-07",
           "label": "Extra bolagsstämma om inlösen av D-aktier (avstämning 27 nov, anmälan senast 1 dec)"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Acceptperiod för återköpserbjudandet på D-aktier öppnar (14–28 dec)"
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Slutligt utfall av återköpet och beslut om emission av B-aktier"
+        },
+        {
+          "date": "2027-01-07",
+          "label": "Utbetalning av återköpslikvid"
+        },
+        {
+          "date": "2027-01-12",
+          "label": "Avstämningsdag för inlösen av D-aktier"
+        },
+        {
+          "date": "2027-01-15",
+          "label": "Utbetalning av inlösenlikvid; D-aktierna avnoteras"
         }
       ],
       "analysts": {
@@ -1663,6 +1725,10 @@
         {
           "date": "2026-11-25",
           "text": "Q3-rapporten (24 nov): hyresintäkter 488 MSEK (+4,7 %) och driftnetto 352 MSEK (+11 %). En förvärvsvinst på 2 978 MSEK från KlaraBo-affären lyfte rörelseresultatet och substansvärdet till 8,50 kr per aktie (7,94 i juni), men resultatet per stamaktie blev −0,53 kr, belåningsgraden steg till 56,1 % och räntetäckningen föll till cirka 1,5x. Nye vd Morfiadakis vill renodla SBB till ett investeringsbolag inom samhällsinfrastruktur; ingen prognos. Driften går åt rätt håll, men balansräkningen är fortsatt svag – den negativa hållningen och mycket hög risk står kvar."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Röstrådgivaren ISS rekommenderar aktieägarna att rösta ja till återköp och inlösen av D-aktierna på extrastämman 7 december (30 nov). Vid stämman 23 oktober fick förslaget 92 % stöd, men föll eftersom bara 23 % av D-aktierna var företrädda och det krävs två tredjedelars majoritet inom aktieslaget. SBB har också publicerat informationsdokumentet för B-aktieemissionen i erbjudandet (2 dec) med ny tidplan: acceptperiod 14–28 december, utfall 29 december, återköpslikvid 7 januari och inlösen med avnotering av D-aktierna 15 januari 2027. ISS stöd ökar chansen att förslaget går igenom, vilket förenklar kapitalstrukturen men späder ut stamaktieägarna. Hållningen står kvar som negativ."
         }
       ],
       "links": [
@@ -1680,6 +1746,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "SBB – ISS rekommenderar ja till inlösen av D-aktier (30 nov 2026)",
+          "url": "https://www.inderes.fi/en/releases/iss-recommends-shareholders-to-vote-in-favour-of-the-repurchase-and-redemption-of-sbbs-class-d-shares"
+        },
+        {
+          "title": "SBB – informationsdokument för emissionen i återköpserbjudandet (2 dec 2026)",
+          "url": "https://www.inderes.fi/en/releases/sbb-publishes-information-document-regarding-the-share-issue-under-the-buy-back-offer-1"
+        },
         {
           "title": "Börsvärlden – nyhetsflöde SBB",
           "url": "https://borsvarlden.com/Foretagsinfo/sbb"
@@ -1703,14 +1777,6 @@
         {
           "title": "Placera – Erik Salén ersätter Arvid Svensson i SBB:s valberedning (19 nov 2026)",
           "url": "https://www.placera.se/telegram/samhallsbyggnadsbolaget-i-norden-erik-salen-ersatter-arvid-svensson-i-valberedningen-i-sbb-20261119"
-        },
-        {
-          "title": "Placera – SBB ökar hyresintäkterna och driftnettot i Q3 (24 nov 2026)",
-          "url": "https://www.placera.se/nyheter/sbb-okar-hyresintakterna-och-driftnetto-i-tredje-kvartalet-2026-11-24"
-        },
-        {
-          "title": "Hurbra – SBB rapport Q3 2026",
-          "url": "https://hurbra.se/sbb-rapport-q3-2026/"
         }
       ]
     },
@@ -1904,6 +1970,10 @@
         {
           "date": "2026-11-30",
           "text": "Volvo Cars har börjat testa Hexagons humanoida robotar i fabriken i Gent, med målet att använda dem i ordinarie produktion från mitten av 2027 (26 nov). Det är ett litet steg för automatiseringen och påverkar inte bilden på kort sikt. Försäljningen för tremånadersperioden till och med november väntas i början av december. Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Försäljningen september–november (2 dec) blev 150 919 bilar, −17 % mot 181 798 året innan (aug–okt: −16 %). Helelektriska bilar ökade 28 % till 55 435 och utgör 37 %, medan laddhybrider föll 36 % till 29 152 och mildhybrider/förbränningsmotor 28 % till 66 332. Bolaget pekar på hård konkurrens och svag makro i Kina, svag efterfrågan i USA efter att elbilsstöden tagits bort, och i Europa på att leveranserna bromsas av en långsammare produktionsökning för EX60 och bytet till nya XC90, XC60 och XC40 – leveranserna av dem väntas börja inom några veckor. Aktien föll som mest 2,5 % efter beskedet. Volymfallet fortsätter i samma takt och bekräftar den negativa hållningen med hög risk."
         }
       ],
       "links": [
@@ -1917,6 +1987,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Volvo Cars – försäljning september–november 2026",
+          "url": "https://www.volvocars.com/intl/media/press-releases/ED22C22650C11324/"
+        },
         {
           "title": "Carup – Volvo Cars dementerar nyemission (12 nov 2026)",
           "url": "https://carup.se/volvo-cars-dementerar-nyemission-inga-forberedelser-pagar/"
@@ -1944,10 +2018,6 @@
         {
           "title": "Börsvärlden – Volvo Cars får företagsbot på 23 miljoner",
           "url": "https://borsvarlden.com/artiklar/volvo-cars-far-foretagsbot-pa-23-miljoner-efter-allvarlig-arbetsplatsolycka"
-        },
-        {
-          "title": "Börsvärlden – Volvo Cars",
-          "url": "https://borsvarlden.com/Foretagsinfo/volvo-cars"
         }
       ]
     },
@@ -2227,6 +2297,14 @@
         {
           "date": "2027-02-11",
           "label": "Bokslutskommuniké 2026"
+        },
+        {
+          "date": "2027-04-01",
+          "label": "X-dag för utdelningen av Bergslagets Skogar (A ger A, R ger B)"
+        },
+        {
+          "date": "2027-04-05",
+          "label": "Väntad första handelsdag för Bergslagets Skogar i Stockholm och Helsingfors"
         }
       ],
       "analysts": {
@@ -2320,6 +2398,10 @@
         {
           "date": "2026-11-24",
           "text": "Stora Enso publicerade 23 november en informationsbroschyr om avknoppningen av Bergslagets Skogar. Tidplanen ligger fast: extrastämma 15 december, planerad registrering av delningen 31 mars 2027 och notering i Stockholm och Helsingfors snarast därefter. Bergslagets Skogar får huvudkontor i Falun och cirka 1,22 miljoner hektar skog och lever främst på att sälja avverkningsrätter. Inga nya siffror som ändrar case:t; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Nasdaq Derivatives har meddelat (25 nov) hur derivaten justeras för avknoppningen: varje A-aktie ger en A-aktie i Bergslagets Skogar och varje R-aktie en B-aktie, med x-dag 1 april 2027 och väntad första handelsdag 5 april. BlackRocks innehav gick under 5 % den 1 december (tidigare 5,02 %), enligt en flaggning 2 december. Inga nya riktkurser. Tidplanen för avknoppningen blir tydligare; hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -2337,6 +2419,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "Stora Enso – flaggning BlackRock (1 dec 2026)",
+          "url": "https://www.inderes.fi/en/releases/stora-enso-oyj-notification-of-change-in-holdings-according-to-chapter-9-section-10-of-the-finnish-securities-markets-act-1-december-2026"
+        },
+        {
+          "title": "Nasdaq – justering av Stora Enso-derivat för Bergslagets Skogar (25 nov 2026)",
+          "url": "https://view.news.eu.nasdaq.com/view?id=b0b51ca67255ae7a60484f5ae9546e1fa&lang=en"
+        },
         {
           "title": "Stora Enso – informationsbroschyr om avknoppningen av Bergslagets Skogar (23 nov 2026)",
           "url": "https://prnewswire.com/news-releases/stora-enso-publishes-information-brochure-on-the-demerger-process-and-bergslagets-skogar-as-a-standalone-company-302947998.html"
@@ -2360,14 +2450,6 @@
         {
           "title": "Placera – Stora Enso sämre än väntat (23 jul)",
           "url": "https://www.placera.se/nyheter/stora-enso-samre-an-vantat-2026-07-23"
-        },
-        {
-          "title": "Inderes – Stora Enso Q3'26 förhandsanalys",
-          "url": "https://www.inderes.fi/analyst-comments/stora-enso-q326-ennakko-suunta-on-pysynyt-ylamaessa-mutta-askel-on-raskas"
-        },
-        {
-          "title": "Stora Enso – rapportdatum 2026",
-          "url": "https://www.storaenso.com/en/newsroom/regulatory-and-investor-releases/2025/4/stora-ensos-financial-reports-and-agm-in-2026"
         }
       ]
     },
@@ -2591,6 +2673,10 @@
         {
           "date": "2026-11-30",
           "text": "Aktien återhämtade sig och stängde på 57,40 USD den 27 november (+5,4 % under en halvdag), en uppgång på knappt 12 % under veckan men fortfarande cirka 13 % ned i november. Lyftet drevs av chipsektorn. Den 10 december prövar en domstol i Delaware yrkandena om att avvisa en aktieägarstämning som gäller statens ägarandel (cirka 275 miljoner aktier, runt 10 %, mot 8,9 mdr USD i bidrag). Rättelse: KeyBancs sänkning från 155 till 140 USD kom 17 november och hade inget med kursfallet 24 november att göra. Hållningen står kvar som neutral med hög risk."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Aktien steg 5,6 % till 62,54 USD den 1 december i ett brett chiprally och föll 3,3 % till 60,50 USD dagen efter när sektorn vände. På UBS-konferensen 1 december sa ledningen att verksamheten med kundanpassade chip går i en takt över 5 mdr USD per år, att CFO Zinsner väntar sig mer än fördubblad kapacitet för Granite Rapids 2027 utan att den räcker till efterfrågan, att serverlagret är i princip slut fram till Q1 2027 och att ny kapacitet i Irland och Oregon kommer under andra halvåret 2027. The Information rapporterar att Tesla diskuterat att låta Intel tillverka AI-chip, men inget avtal finns. Flera advokatbyråer driver grupptalan (sista dag att anmäla huvudkärande 12 januari 2027). Efterfrågesignalerna är positiva, men utan bekräftade foundry-kunder står hållningen kvar som neutral med hög risk."
         }
       ],
       "links": [
@@ -2600,6 +2686,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "Trefis – Why did Intel stock jump (2 dec 2026)",
+          "url": "https://www.trefis.com/stock/intc/articles/630673/why-did-intel-stock-jump/2026-12-02"
+        },
+        {
+          "title": "MarketBeat – Intel upp 5,6 % (1 dec 2026)",
+          "url": "https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-shares-up-56-heres-what-happened-2026-12-01/"
+        },
         {
           "title": "TradingKey – Intel market movers (10 nov)",
           "url": "https://www.tradingkey.com/news/market-movers/262299231-market-movers-intc-20261110"
@@ -2623,14 +2717,6 @@
         {
           "title": "24/7 Wall St – KeyBanc upprepar köp på Intel (24 nov 2026)",
           "url": "https://247wallst.com/investing/2026/11/24/intel-has-plummeted-30-over-30-days-this-pro-analyst-reiterated-his-buy-status-predicting-133-gains/"
-        },
-        {
-          "title": "FinanceFeeds – Intel-aktien efter veckan (29 nov 2026)",
-          "url": "https://financefeeds.com/intel-intc-stock-57-sunday-week-ahead-down-12-7-percent-in-november-bull-62-bear-51/"
-        },
-        {
-          "title": "Journal Arta – Intel inför förhandlingen 10 dec (28 nov 2026)",
-          "url": "https://journalarta.com/en/2026/11/28/intel-stock-jumps-more-than-5-as-chipmakers-rally-ahead-of-dec-10-hearing/"
         }
       ]
     }
