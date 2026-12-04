@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "stocks": [
     {
       "id": "electrolux",
@@ -1729,6 +1729,10 @@
         {
           "date": "2026-12-03",
           "text": "Röstrådgivaren ISS rekommenderar aktieägarna att rösta ja till återköp och inlösen av D-aktierna på extrastämman 7 december (30 nov). Vid stämman 23 oktober fick förslaget 92 % stöd, men föll eftersom bara 23 % av D-aktierna var företrädda och det krävs två tredjedelars majoritet inom aktieslaget. SBB har också publicerat informationsdokumentet för B-aktieemissionen i erbjudandet (2 dec) med ny tidplan: acceptperiod 14–28 december, utfall 29 december, återköpslikvid 7 januari och inlösen med avnotering av D-aktierna 15 januari 2027. ISS stöd ökar chansen att förslaget går igenom, vilket förenklar kapitalstrukturen men späder ut stamaktieägarna. Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB från 1,49 till 1,38 % (positionsdatum 2 dec, enligt FI:s register). Det är fortfarande en av de största blankarna i aktien, men minskningen kommer inför extrastämman 7 december om D-aktierna. FI visar bara en ny rad när positionen korsar ett tiondels steg, så exakt hur mycket som täckts mellan stegen syns inte. Hållningen står kvar som negativ."
         }
       ],
       "links": [
