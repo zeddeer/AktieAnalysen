@@ -1,10 +1,6 @@
 {
- "historiska": {
-  "url": "https://www.fi.se/BlankningsRegister/GetHistFile",
-  "rows": 39516
- },
  "aktuella": {
   "url": "https://www.fi.se/BlankningsRegister/GetAktuellFile",
-  "rows": 253
+  "rows": 255
  }
 }
