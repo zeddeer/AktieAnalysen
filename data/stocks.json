@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "stocks": [
     {
       "id": "electrolux",
@@ -99,7 +99,7 @@
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (6 nov 2026)",
         "targets": [
           {
-            "date": "",
+            "date": "2026-12-03",
             "bank": "JPMorgan",
             "rating": "Neutral",
             "target": 35.5
@@ -674,6 +674,10 @@
       "events": [
         {
           "date": "2026-12-10",
+          "label": "IBM Quantum Day"
+        },
+        {
+          "date": "2026-12-10",
           "label": "Utbetalning av kvartalsutdelning 1,69 USD"
         }
       ],
@@ -682,6 +686,12 @@
         "avgTarget": 258.36,
         "avgTargetNote": "Snitt enligt MarketBeat (20 köp, 12 behåll, 2 sälj)",
         "targets": [
+          {
+            "date": "2026-12-04",
+            "bank": "Evercore ISI",
+            "rating": "Köp (Outperform)",
+            "target": 275
+          },
           {
             "date": "2026-10-22",
             "bank": "JPMorgan",
@@ -800,6 +810,10 @@
         {
           "date": "2026-12-02",
           "text": "Enligt Rest of World (återgivet av HR Katha 1 dec) har IBM gett en del amerikanska konsulter på H-1B-visum tre veckor att välja mellan att flytta till ett kontor utomlands eller sluta med tre månaders avgångsvederlag; sista arbetsdag blir 31 december. Det följer på att IBM slutat sponsra visum och gröna kort för de flesta konsultroller. Hur många som berörs uppges inte. Det är en del av kostnadsjusteringen i Consulting och ändrar inte bilden; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Aktien steg 8,7 % den 3 december, största dagsuppgången sedan maj, efter att NSA, CISA och ONCD (2 dec) uppmanat till snabbare övergång till kvantsäker kryptering – IBM har varit med och tagit fram flera av NIST:s standarder för postkvantkryptering. Evercore ISI upprepade köp (Outperform) med riktkurs 275 USD (4 dec) med hänvisning till efterfrågan på kvantsäker säkerhet. Aktien stängde på 270,61 USD den 4 december (−1,5 %), över snittriktkursen. Nästa hållpunkt är IBM Quantum Day 10 december. Uppgången bygger på förväntningar snarare än nya siffror; hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -813,10 +827,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "Benzinga – analytiker höjer IBM efter Q3 (2026-10-22)",
-          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62541796/these-analysts-boost-their-forecasts-on-ibm-following-upbeat-q3-results"
-        },
         {
           "title": "Microsoft – IBM och Microsoft lanserar AI-agentplattform (10 nov)",
           "url": "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/"
@@ -844,6 +854,10 @@
         {
           "title": "HR Katha – IBM ger H-1B-anställda till 31 dec att flytta eller sluta (1 dec 2026)",
           "url": "https://hrkatha.com/news/ibm-gives-h-1b-employees-until-31-dec-to-relocate-or-leave-with-three-months-severance"
+        },
+        {
+          "title": "Ad-hoc-news – Evercore ISI behåller Outperform och 275 USD för IBM (5 dec 2026)",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ibm-stock-evercore-isi-keeps-outperform-call-at-275-us-dollars/70649354"
         }
       ]
     },
@@ -1393,7 +1407,8 @@
         "Fler riktkursjusteringar efter Q3 – hittills mest små förändringar.",
         "Prisutvecklingen i Europa och USA under Q4 och effekten av EU:s skyddsåtgärder.",
         "Status för Oxelösund (start Q2 2027) och Luleå (slutet av 2029).",
-        "Byggentreprenad i Luleå efter att NCC lämnar – risk för förseningar och högre kostnader."
+        "Byggentreprenad i Luleå efter att NCC lämnar – risk för förseningar och högre kostnader.",
+        "Sjukdomsfallen vid bygget i Luleå: arbetsmiljöutredningen, polisens förundersökning och om arbetet påverkas."
       ],
       "events": [
         {
@@ -1406,6 +1421,12 @@
         "avgTarget": 113.71,
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (spann 78–145 kr)",
         "targets": [
+          {
+            "date": "2026-12-03",
+            "bank": "JPMorgan",
+            "rating": "Neutral",
+            "target": 97
+          },
           {
             "date": "2026-12-02",
             "bank": "Citi",
@@ -1508,6 +1529,10 @@
         {
           "date": "2026-12-03",
           "text": "Citi höjde riktkursen från 120 till 125 kr med upprepad köp (2 dec), när aktien stod i 96,28 kr. Banken räknar med fasta stålpriser under vintern och början av 2027, pekar på att spotpriset på grovplåt i USA stigit cirka 10 % under Q4 – vilket kan få SSAB Americas att slå sin guidning – och höjer EBITDA-prognoserna för 2027–2028 med tvåsiffriga procenttal. Värderingen anges till 4,9 gånger väntad EBITDA 2027, och Citi räknar med att nettokassan vänds till nettoskuld 2028 när Luleåbygget tar fart. Arctic Securities har också lagt SSAB i sin modellportfölj för december. Starkare prisbild på kort sikt, men investeringsrisken i Luleå består; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Bygget av det nya stålverket på Svartön i Luleå har fått problem med sjukdomsfall. Boende i närheten uppger symtom som liknar dem som arbetare tidigare rapporterat, bland annat näsblod, och har gjort en polisanmälan. Polisen har inlett en förundersökning om miljöbrott och vållande till sjukdom; arbetsmiljöutredningen omfattar 46 fall. SSAB säger att bolaget inte informerats om förundersökningen och att det samarbetar med myndigheterna (Piteå-Tidningen 5 dec). Under helgen sökte ytterligare fyra arbetare vård, orsaken är oklar och SSAB ska lämna mer information under måndagen (SVT via Finwire 7 dec). JPMorgan sänkte samtidigt riktkursen från 100 till 97 kr med neutral (3 dec). Ännu oklart om det påverkar tidplanen, men det ökar projektrisken i Luleå; hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -1525,6 +1550,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "Börsvärlden – Fyra arbetare har sökt vård vid SSAB:s stålverksbygge i Luleå (7 dec 2026)",
+          "url": "https://borsvarlden.com/artiklar/fyra-arbetare-har-sokt-vard-vid-ssabs-stalverksbygge-i-lulea"
+        },
+        {
+          "title": "Piteå-Tidningen – Förundersökning om miljöbrott vid SSAB i Luleå (5 dec 2026)",
+          "url": "https://pt.se/nyheter/lulea/artikel/forundersokning-om-miljobrott-vid-ssab-i-lulea/rgo50v0j"
+        },
         {
           "title": "Börsvärlden – Citi höjer riktkursen för SSAB till 125 kr (2 dec 2026)",
           "url": "https://borsvarlden.com/artiklar/citi-hojer-riktkursen-for-ssab-till-125-kronor-ser-starkare-prisutsikter"
@@ -1548,14 +1581,6 @@
         {
           "title": "Placera – SSAB:s rörelseresultat i linje med konsensus",
           "url": "https://www.placera.se/nyheter/ssab-s-rorelseresultat-i-linje-med-konsensus-2026-10-28"
-        },
-        {
-          "title": "SSAB – Rapport för andra kvartalet 2026 (Cision)",
-          "url": "https://news.cision.com/se/ssab/r/rapport-for-andra-kvartalet-2026,c4376671"
-        },
-        {
-          "title": "SSAB – Q2 2026 report (PDF)",
-          "url": "https://www.ssab.com/-/media/files/company/investors/interim-reports/2026/ssab-q2-2026-report_eng_f.pdf?m=20260722051929"
         }
       ]
     },
@@ -1978,6 +2003,10 @@
         {
           "date": "2026-12-03",
           "text": "Försäljningen september–november (2 dec) blev 150 919 bilar, −17 % mot 181 798 året innan (aug–okt: −16 %). Helelektriska bilar ökade 28 % till 55 435 och utgör 37 %, medan laddhybrider föll 36 % till 29 152 och mildhybrider/förbränningsmotor 28 % till 66 332. Bolaget pekar på hård konkurrens och svag makro i Kina, svag efterfrågan i USA efter att elbilsstöden tagits bort, och i Europa på att leveranserna bromsas av en långsammare produktionsökning för EX60 och bytet till nya XC90, XC60 och XC40 – leveranserna av dem väntas börja inom några veckor. Aktien föll som mest 2,5 % efter beskedet. Volymfallet fortsätter i samma takt och bekräftar den negativa hållningen med hög risk."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Blankning: Citadel Advisors är ny publik blankare med 0,52 % av aktierna (positionsdatum 3 dec enligt FI:s register). Den totala publika blankningen är 4,02 % fördelad på tre aktörer (Finwire 4 dec). Citadel Advisors hade senast en publik position i Volvo Cars i oktober 2025. FI visar bara en ny rad när positionen korsar ett tiondels steg. Ännu en aktör som spelar på nedgång stämmer med den negativa hållningen, som står kvar."
         }
       ],
       "links": [
@@ -1991,6 +2020,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Placera – Citadel Advisors ny publik blankare i Volvo Cars (4 dec 2026)",
+          "url": "https://www.placera.se/telegram/volvo-car-citadel-advisors-ny-publik-blankare-i-volvo-cars-20261204"
+        },
         {
           "title": "Volvo Cars – försäljning september–november 2026",
           "url": "https://www.volvocars.com/intl/media/press-releases/ED22C22650C11324/"
@@ -2018,10 +2051,6 @@
         {
           "title": "Placera – Nordea sänker prognoserna för Volvo Cars",
           "url": "https://www.placera.se/nyheter/nordea-sanker-prognoserna-rejalt-for-volvo-cars-2026-10-13"
-        },
-        {
-          "title": "Börsvärlden – Volvo Cars får företagsbot på 23 miljoner",
-          "url": "https://borsvarlden.com/artiklar/volvo-cars-far-foretagsbot-pa-23-miljoner-efter-allvarlig-arbetsplatsolycka"
         }
       ]
     },
@@ -2681,6 +2710,10 @@
         {
           "date": "2026-12-03",
           "text": "Aktien steg 5,6 % till 62,54 USD den 1 december i ett brett chiprally och föll 3,3 % till 60,50 USD dagen efter när sektorn vände. På UBS-konferensen 1 december sa ledningen att verksamheten med kundanpassade chip går i en takt över 5 mdr USD per år, att CFO Zinsner väntar sig mer än fördubblad kapacitet för Granite Rapids 2027 utan att den räcker till efterfrågan, att serverlagret är i princip slut fram till Q1 2027 och att ny kapacitet i Irland och Oregon kommer under andra halvåret 2027. The Information rapporterar att Tesla diskuterat att låta Intel tillverka AI-chip, men inget avtal finns. Flera advokatbyråer driver grupptalan (sista dag att anmäla huvudkärande 12 januari 2027). Efterfrågesignalerna är positiva, men utan bekräftade foundry-kunder står hållningen kvar som neutral med hög risk."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Aktien steg 4,2 % till 63,06 USD den 3 december på rapporten om Tesla-samtal, men föll 7,2 % till 58,51 USD den 4 december i en bred nedgång för chipaktier (Nvidia −8,5 %, Micron −6,8 %) efter en WSJ-artikel om OpenAI:s intäkter. Förhandlingen i Delaware om att avvisa aktieägarstämningen kring statens ägarandel är bekräftad till 10 december. Inga nya riktkursändringar. Hållningen står kvar som neutral med hög risk."
         }
       ],
       "links": [
@@ -2690,6 +2723,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "FinanceFeeds – Intel faller 7 % och raderar Tesla-uppgången (5 dec 2026)",
+          "url": "https://financefeeds.com/intel-intc-stock-58-saturday-week-ahead-7-percent-drop-erases-tesla-talks-rally-bull-63-bear-57/"
+        },
         {
           "title": "Trefis – Why did Intel stock jump (2 dec 2026)",
           "url": "https://www.trefis.com/stock/intc/articles/630673/why-did-intel-stock-jump/2026-12-02"
@@ -2717,10 +2754,6 @@
         {
           "title": "Motley Fool – Why Intel stock fell today (24 nov 2026)",
           "url": "https://www.fool.com/investing/2026/11/24/why-intel-stock-fell-today/"
-        },
-        {
-          "title": "24/7 Wall St – KeyBanc upprepar köp på Intel (24 nov 2026)",
-          "url": "https://247wallst.com/investing/2026/11/24/intel-has-plummeted-30-over-30-days-this-pro-analyst-reiterated-his-buy-status-predicting-133-gains/"
         }
       ]
     }
