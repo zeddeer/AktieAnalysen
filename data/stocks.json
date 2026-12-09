@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "stocks": [
     {
       "id": "electrolux",
@@ -1533,6 +1533,10 @@
         {
           "date": "2026-12-07",
           "text": "Bygget av det nya stålverket på Svartön i Luleå har fått problem med sjukdomsfall. Boende i närheten uppger symtom som liknar dem som arbetare tidigare rapporterat, bland annat näsblod, och har gjort en polisanmälan. Polisen har inlett en förundersökning om miljöbrott och vållande till sjukdom; arbetsmiljöutredningen omfattar 46 fall. SSAB säger att bolaget inte informerats om förundersökningen och att det samarbetar med myndigheterna (Piteå-Tidningen 5 dec). Under helgen sökte ytterligare fyra arbetare vård, orsaken är oklar och SSAB ska lämna mer information under måndagen (SVT via Finwire 7 dec). JPMorgan sänkte samtidigt riktkursen från 100 till 97 kr med neutral (3 dec). Ännu oklart om det påverkar tidplanen, men det ökar projektrisken i Luleå; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Totalt åtta personer på bygget i Luleå fick symtom (huvudvärk och andningsbesvär) under helgen 5–6 december och skickades på vårdkontroll, enligt NCC till SVT Norrbotten 7 dec (via HurBra). NCC har pausat arbetet i den berörda delen av området i väntan på provsvar och SSAB:s mätresultat; orsaken är oklar och inget datum för återstart har getts. Det är andra gången i år som sjukdomsfall stoppar arbete i Luleå, vilket ökar risken för förseningar. Hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -1550,6 +1554,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "HurBra – Nya sjukdomsfall vid SSAB:s stålverksbygge i Luleå (6–7 dec 2026)",
+          "url": "https://hurbra.se/ssab-lulea-sjukdomsfall-6-december-2026/"
+        },
         {
           "title": "Börsvärlden – Fyra arbetare har sökt vård vid SSAB:s stålverksbygge i Luleå (7 dec 2026)",
           "url": "https://borsvarlden.com/artiklar/fyra-arbetare-har-sokt-vard-vid-ssabs-stalverksbygge-i-lulea"
@@ -1577,10 +1585,6 @@
         {
           "title": "SSAB – Report for Q3 2026 (Inderes)",
           "url": "https://www.inderes.fi/en/releases/ssab-report-for-q3-2026"
-        },
-        {
-          "title": "Placera – SSAB:s rörelseresultat i linje med konsensus",
-          "url": "https://www.placera.se/nyheter/ssab-s-rorelseresultat-i-linje-med-konsensus-2026-10-28"
         }
       ]
     },
@@ -1598,7 +1602,7 @@
       "stance": "negativ",
       "risk": "mycket hög",
       "thesis": "SBB har blivit ett holdingbolag med tre kärninnehav (Sveafastigheter, Nordiqus och PPI) och handlas långt under substansvärdet. Men belåningen är hög, räntetäckningen svag och stora obligationsförfall väntar 2027, och aktien är börsens mest blankade.",
-      "summary": "Efter flera års krishantering består SBB i dag främst av andelar i Sveafastigheter (bostäder, efter fusionen med KlaraBo 30 september), Nordiqus (utbildningsfastigheter) och Public Property Invest (samhällsfastigheter), och alla tre betalar nu utdelning till SBB. Q3-rapporten 24 november visade högre hyresintäkter och driftnetto och ett långsiktigt substansvärde på 8,50 kr per aktie (7,94 i juni), lyft av en förvärvsvinst från KlaraBo-affären. Samtidigt steg belåningsgraden till 56,1 % och räntetäckningen föll till omkring 1,5x, och resultatet per stamaktie var negativt. Ny vd är Andreas Morfiadakis, som vill göra SBB till ett investeringsbolag inom samhällsinfrastruktur; bolaget räknar med att intjäningsförmågan till stamägarna ökat till 1 057 MSEK och att utdelningarna från innehaven uppgår till cirka 905 MSEK per år. 2027 förfaller cirka 6 mdr i obligationer. D-aktieinlösen (7,94 kr per aktie) föll på extrastämman 23 oktober och prövas igen på en ny stämma 7 december. Blankningen är cirka 16 %, bland de högsta på börsen.",
+      "summary": "Efter flera års krishantering består SBB i dag främst av andelar i Sveafastigheter (bostäder, efter fusionen med KlaraBo 30 september), Nordiqus (utbildningsfastigheter) och Public Property Invest (samhällsfastigheter), och alla tre betalar nu utdelning till SBB. Q3-rapporten 24 november visade högre hyresintäkter och driftnetto och ett långsiktigt substansvärde på 8,50 kr per aktie (7,94 i juni), lyft av en förvärvsvinst från KlaraBo-affären. Samtidigt steg belåningsgraden till 56,1 % och räntetäckningen föll till omkring 1,5x, och resultatet per stamaktie var negativt. Ny vd är Andreas Morfiadakis, som vill göra SBB till ett investeringsbolag inom samhällsinfrastruktur; bolaget räknar med att intjäningsförmågan till stamägarna ökat till 1 057 MSEK och att utdelningarna från innehaven uppgår till cirka 905 MSEK per år. 2027 förfaller cirka 6 mdr i obligationer. D-aktieinlösen (7,94 kr eller 1,567 B-aktier per D-aktie) föll på extrastämman 23 oktober och igen på extrastämman 7 december, då 48 % av de röstande D-aktierna sa ja mot krävda två tredjedelar. Blankningen är cirka 16 %, bland de högsta på börsen.",
       "keyFigures": [
         {
           "label": "Hyresintäkter Q3",
@@ -1668,37 +1672,12 @@
         "Börsens mest blankade aktie (≈ 16 %) – marknaden tvivlar på balansräkningen."
       ],
       "watch": [
-        "Extrastämman 7 december: går D-ägarna med på inlösen, eller tvingas SBB höja budet?",
+        "D-aktierna efter nejet 7 december: vilket nästa steg väljer styrelsen för kapitalstrukturen?",
         "Q4-rapporten: första hela kvartalet efter fusionen, belåning och räntetäckning.",
         "Plan för obligationsförfallen 2027 och eventuella nya försäljningar.",
         "Förändringar i blankningen och kreditbetyget."
       ],
-      "events": [
-        {
-          "date": "2026-12-07",
-          "label": "Extra bolagsstämma om inlösen av D-aktier (avstämning 27 nov, anmälan senast 1 dec)"
-        },
-        {
-          "date": "2026-12-14",
-          "label": "Acceptperiod för återköpserbjudandet på D-aktier öppnar (14–28 dec)"
-        },
-        {
-          "date": "2026-12-29",
-          "label": "Slutligt utfall av återköpet och beslut om emission av B-aktier"
-        },
-        {
-          "date": "2027-01-07",
-          "label": "Utbetalning av återköpslikvid"
-        },
-        {
-          "date": "2027-01-12",
-          "label": "Avstämningsdag för inlösen av D-aktier"
-        },
-        {
-          "date": "2027-01-15",
-          "label": "Utbetalning av inlösenlikvid; D-aktierna avnoteras"
-        }
-      ],
+      "events": [],
       "analysts": {
         "consensus": "Behåll",
         "avgTarget": null,
@@ -1758,6 +1737,10 @@
         {
           "date": "2026-12-04",
           "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB från 1,49 till 1,38 % (positionsdatum 2 dec, enligt FI:s register). Det är fortfarande en av de största blankarna i aktien, men minskningen kommer inför extrastämman 7 december om D-aktierna. FI visar bara en ny rad när positionen korsar ett tiondels steg, så exakt hur mycket som täckts mellan stegen syns inte. Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Extrastämman 7 december röstade åter nej till återköp och inlösen av D-aktierna. Stämman som helhet stödde förslaget (cirka 98 % av rösterna, 93 % av aktierna), men bland D-aktierna röstade bara cirka 24,5 miljoner ja mot 26,3 miljoner nej – omkring 48 % mot krävda två tredjedelar. Ja-rösterna ökade med 56 % jämfört med oktober. Stämman godkände däremot att SBB får acceptera PPI:s bud på andelarna i Preservium Property (cirka 35 %), Origa Care (cirka 34 %) och One Publicus (cirka 31 %); Preservium-affären kräver myndighetsgodkännanden. Styrelsen ska utvärdera nästa steg för kapitalstrukturen, och Ilija Batljan säger att processen nu är avslutad. Därmed faller den planerade tidplanen för återköp och inlösen. SBB kan inte köpa tillbaka D-aktier på marknaden förrän den uppskjutna hybridräntan (864 MSEK) är betald. Den förenklade kapitalstrukturen uteblir, så osäkerheten kring D-aktiens växande utdelningsrätt består. Hållningen står kvar som negativ."
         }
       ],
       "links": [
@@ -1775,6 +1758,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "Placera – SBB:s förslag om återköp och inlösen av D-aktier faller (7 dec 2026)",
+          "url": "https://www.placera.se/nyheter/sbb-s-forslag-om-aterkop-och-inlosen-av-d-aktier-faller-2026-12-07"
+        },
+        {
+          "title": "Fastighetssverige – Förslag om SBB:s aktieåterköp föll igen (7 dec 2026)",
+          "url": "https://www.fastighetssverige.se/artikel/forslag-om-sbbs-aktieaterkop-foll-igen/"
+        },
         {
           "title": "SBB – ISS rekommenderar ja till inlösen av D-aktier (30 nov 2026)",
           "url": "https://www.inderes.fi/en/releases/iss-recommends-shareholders-to-vote-in-favour-of-the-repurchase-and-redemption-of-sbbs-class-d-shares"
@@ -1798,14 +1789,6 @@
         {
           "title": "Aktiespararna – SBB-storägare köper D-aktier (9 nov)",
           "url": "https://www.aktiespararna.se/nyheter/sbb-storagare-koper-d-aktier-efter-nobbat-inlosenforslag"
-        },
-        {
-          "title": "SBB – pressmeddelanden",
-          "url": "https://www.sbbnorden.se/sv/section/media/pressmeddelanden/"
-        },
-        {
-          "title": "Placera – Erik Salén ersätter Arvid Svensson i SBB:s valberedning (19 nov 2026)",
-          "url": "https://www.placera.se/telegram/samhallsbyggnadsbolaget-i-norden-erik-salen-ersatter-arvid-svensson-i-valberedningen-i-sbb-20261119"
         }
       ]
     },
