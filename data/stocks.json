@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "stocks": [
     {
       "id": "electrolux",
@@ -960,16 +960,16 @@
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen",
         "targets": [
           {
+            "date": "2026-12-08",
+            "bank": "Nordea",
+            "rating": "Köp",
+            "target": 225
+          },
+          {
             "date": "2026-10-12",
             "bank": "DNB Carnegie",
             "rating": "Köp",
             "target": 205
-          },
-          {
-            "date": "2026-05-19",
-            "bank": "Nordea",
-            "rating": "Köp",
-            "target": 195
           },
           {
             "date": "2026-05-18",
@@ -1011,6 +1011,10 @@
         {
           "date": "2026-11-23",
           "text": "SkiStar meddelade den 19 november säsongsstarten: smygpremiär i Vemdalen 21 november och ordinarie öppning 27 november, Sälen och Trysil 4 december, Åre och Hemsedal 11 december. Inför säsongen har 306 MSEK investerats i snötillverkning, med 489 nya snökanoner. Fri av- och ombokning gäller till 18 december, därefter en snögaranti om ett minsta antal öppna nedfarter per destination. Inga bokningssiffror lämnades. Tidig öppning och större snökapacitet minskar risken för en svag start; hållningen står kvar som positiv."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Nordea höjde riktkursen från 195 till 225 kr med upprepad köp (8 dec). Banken lyfter rörelseresultatprognoserna för 2026/27–2027/28 med 2–3 % inför Q1-rapporten 18 december, räknar med att bokningarna växer omkring 3 % per år och med ungefär 12 % årlig EBIT-tillväxt fram till 2027/28; riktkursen motsvarar cirka 18 gånger EV/EBIT 2026/27. Det är den högsta riktkursen bland de bevakande bankerna och stödjer bilden av en stabil säsongsstart. Hållningen står kvar."
         }
       ],
       "links": [
@@ -1028,10 +1032,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "Börskollen – SkiStar",
-          "url": "https://www.borskollen.se/aktie/skistar"
-        },
         {
           "title": "Börskollen – SkiStar riktkurser",
           "url": "https://www.borskollen.se/aktie/skistar/riktkurs"
@@ -1059,6 +1059,10 @@
         {
           "title": "SkiStar – Nu öppnar SkiStar vintersäsongen (19 nov 2026)",
           "url": "https://www.mynewsdesk.com/se/skistar_ab/news/nu-oeppnar-skistar-vintersaesongen-saa-ser-snoelaeget-ut-paa-destinationerna-515181"
+        },
+        {
+          "title": "Placera – Nordea höjer riktkursen för Skistar till 225 kr (8 dec 2026)",
+          "url": "https://www.placera.se/telegram/skistar-nordea-hojer-riktkursen-for-skistar-till-225-kronor-upprepar-kop-20261208"
         }
       ]
     },
@@ -1408,7 +1412,7 @@
         "Prisutvecklingen i Europa och USA under Q4 och effekten av EU:s skyddsåtgärder.",
         "Status för Oxelösund (start Q2 2027) och Luleå (slutet av 2029).",
         "Byggentreprenad i Luleå efter att NCC lämnar – risk för förseningar och högre kostnader.",
-        "Sjukdomsfallen vid bygget i Luleå: arbetsmiljöutredningen, polisens förundersökning och om arbetet påverkas."
+        "Sjukdomsfallen vid bygget i Luleå: när arbetsplatsen öppnar igen efter stoppet 9 december, arbetsmiljöutredningen och polisens förundersökning."
       ],
       "events": [
         {
@@ -1537,6 +1541,10 @@
         {
           "date": "2026-12-09",
           "text": "Totalt åtta personer på bygget i Luleå fick symtom (huvudvärk och andningsbesvär) under helgen 5–6 december och skickades på vårdkontroll, enligt NCC till SVT Norrbotten 7 dec (via HurBra). NCC har pausat arbetet i den berörda delen av området i väntan på provsvar och SSAB:s mätresultat; orsaken är oklar och inget datum för återstart har getts. Det är andra gången i år som sjukdomsfall stoppar arbete i Luleå, vilket ökar risken för förseningar. Hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "SSAB stängde den 9 december hela byggarbetsplatsen för det nya stålverket på Svartön i Luleå på obestämd tid, enligt NSD (via Placera). Två delområden stängdes redan 8 december; nu omfattas även övriga byggområden, en gasstation samt lager- och logistikytor. Beslutet beskrivs som en försiktighetsåtgärd – inga nya gaslarm eller sjukdomsfall hade tillkommit. B-aktien föll 2,7 % under dagen (Direkt). Ett helt stopp utan återstartsdatum ökar risken för förseningar och merkostnader i Luleåprojektet (planerad start slutet av 2029). Hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -1554,6 +1562,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Placera – Efter sjukdomsfall: SSAB stänger hela byggarbetsplatsen (9 dec 2026)",
+          "url": "https://placera.se/nyheter/efter-sjukdomsfall-ssab-stanger-hela-byggarbetsplatsen-2026-12-09"
+        },
         {
           "title": "HurBra – Nya sjukdomsfall vid SSAB:s stålverksbygge i Luleå (6–7 dec 2026)",
           "url": "https://hurbra.se/ssab-lulea-sjukdomsfall-6-december-2026/"
@@ -1581,10 +1593,6 @@
         {
           "title": "Börskollen – SSAB riktkurser",
           "url": "https://www.borskollen.se/aktie/ssab-b/riktkurs"
-        },
-        {
-          "title": "SSAB – Report for Q3 2026 (Inderes)",
-          "url": "https://www.inderes.fi/en/releases/ssab-report-for-q3-2026"
         }
       ]
     },
