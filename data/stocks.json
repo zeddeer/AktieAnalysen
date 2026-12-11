@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "stocks": [
     {
       "id": "electrolux",
@@ -667,25 +667,35 @@
         "Konsultverksamheten står still och marginalen pressas."
       ],
       "watch": [
+        "Om IBM kan visa att kvantaffären växer mot målet om nära 5 mdr USD i orderstock till 2030 – och hur mycket det syns i siffrorna före dess.",
         "Q4-rapporten i januari (datum ej bekräftat) med mål för 2027.",
         "Om mjukvara håller 7–8 % helårstillväxt utan hjälp av uppskjutna affärer.",
         "Om aktien hittar stöd efter att rapportlyftet vände ned – bruttomarginalen och det oförändrade tillväxtmålet."
       ],
-      "events": [
-        {
-          "date": "2026-12-10",
-          "label": "IBM Quantum Day"
-        },
-        {
-          "date": "2026-12-10",
-          "label": "Utbetalning av kvartalsutdelning 1,69 USD"
-        }
-      ],
+      "events": [],
       "analysts": {
         "consensus": "Måttligt köp",
         "avgTarget": 258.36,
-        "avgTargetNote": "Snitt enligt MarketBeat (20 köp, 12 behåll, 2 sälj)",
+        "avgTargetNote": "Snitt enligt MarketBeat (20 köp, 12 behåll, 2 sälj). Ej uppdaterat efter RBC:s, BofA:s och Morgan Stanleys ändringar i december; TradingKey anger snitt 261,81 USD (spann 174–350) senaste månaden.",
         "targets": [
+          {
+            "date": "2026-12-08",
+            "bank": "RBC Capital",
+            "rating": "Köp (Outperform)",
+            "target": 300
+          },
+          {
+            "date": "",
+            "bank": "Bank of America",
+            "rating": "Köp",
+            "target": 300
+          },
+          {
+            "date": "",
+            "bank": "Morgan Stanley",
+            "rating": "Neutral (Equal-Weight)",
+            "target": 217
+          },
           {
             "date": "2026-12-04",
             "bank": "Evercore ISI",
@@ -735,28 +745,10 @@
             "target": 256
           },
           {
-            "date": "2026-10-22",
-            "bank": "Morgan Stanley",
-            "rating": "Neutral (Equal-Weight)",
-            "target": 240
-          },
-          {
-            "date": "2026-10-15",
-            "bank": "Bank of America",
-            "rating": "Köp",
-            "target": 280
-          },
-          {
             "date": "2026-10-19",
             "bank": "Evercore ISI",
             "rating": "Köp (Outperform)",
             "target": 250
-          },
-          {
-            "date": "2026-10-13",
-            "bank": "RBC Capital",
-            "rating": "Köp (Outperform)",
-            "target": 270
           },
           {
             "date": "",
@@ -814,6 +806,10 @@
         {
           "date": "2026-12-07",
           "text": "Aktien steg 8,7 % den 3 december, största dagsuppgången sedan maj, efter att NSA, CISA och ONCD (2 dec) uppmanat till snabbare övergång till kvantsäker kryptering – IBM har varit med och tagit fram flera av NIST:s standarder för postkvantkryptering. Evercore ISI upprepade köp (Outperform) med riktkurs 275 USD (4 dec) med hänvisning till efterfrågan på kvantsäker säkerhet. Aktien stängde på 270,61 USD den 4 december (−1,5 %), över snittriktkursen. Nästa hållpunkt är IBM Quantum Day 10 december. Uppgången bygger på förväntningar snarare än nya siffror; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "På Quantum Day 10 december satte IBM upp målet om nästan 5 mdr USD per år i kvantorderstock (tecknade avtal minus intäktsförda) till 2030 och en intäktspotential på 30 mdr USD per år inom tio år, byggt på den egna hårdvaruplanen och en marknadsanalys från BCG. För 2027 planeras Nighthawk r3 med 520 qubits och två sammankopplade chip på över 1 000 qubits; målet om feltolerans 2029 står fast. Inför dagen steg aktien omkring 6,8 % den 8 december (stängning cirka 286 USD enligt Trefis), och RBC höjde riktkursen från 270 till 300 USD (köp) och Bank of America från 280 till 300 USD (köp), medan Morgan Stanley sänkte från 240 till 217 USD (neutral). Målen ligger långt fram och aktien har redan stigit kraftigt på kvantförväntningar; hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -827,6 +823,18 @@
         }
       ],
       "sources": [
+        {
+          "title": "Quantum Computing Report – IBM siktar på nästan 5 mdr USD i kvantorderstock 2030 (10 dec 2026)",
+          "url": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/"
+        },
+        {
+          "title": "Stocktwits – RBC höjer riktkursen för IBM inför Quantum Day (8 dec 2026)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/ibm-stock-edges-lower-overnight-after-nearly-7-rally-rbc-capital-raises-price-target-ahead-of-quantum-day/cN5j0RGR9vI"
+        },
+        {
+          "title": "Trefis – Why is IBM stock going up? (9 dec 2026)",
+          "url": "https://www.trefis.com/stock/ibm/articles/632548/why-is-ibm-stock-going-up/2026-12-09"
+        },
         {
           "title": "Microsoft – IBM och Microsoft lanserar AI-agentplattform (10 nov)",
           "url": "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/"
@@ -846,18 +854,6 @@
         {
           "title": "24/7 Wall St – IBM har fallit mer än 30 % från junitoppen (22 nov 2026)",
           "url": "https://247wallst.com/investing/2026/11/22/ibm-has-fallen-more-than-30-from-its-june-high-but-1000-from-five-years-ago-is-still-worth-more-than-2200/"
-        },
-        {
-          "title": "Trefis – IBM stiger 11 % på fem dagar (28 nov 2026)",
-          "url": "https://trefis.com/stock/ibm/articles/629568/international-business-machines-stock-climbs-11-on-a-5-day-winning-streak/2026-11-28"
-        },
-        {
-          "title": "HR Katha – IBM ger H-1B-anställda till 31 dec att flytta eller sluta (1 dec 2026)",
-          "url": "https://hrkatha.com/news/ibm-gives-h-1b-employees-until-31-dec-to-relocate-or-leave-with-three-months-severance"
-        },
-        {
-          "title": "Ad-hoc-news – Evercore ISI behåller Outperform och 275 USD för IBM (5 dec 2026)",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ibm-stock-evercore-isi-keeps-outperform-call-at-275-us-dollars/70649354"
         }
       ]
     },
@@ -1412,12 +1408,12 @@
         "Prisutvecklingen i Europa och USA under Q4 och effekten av EU:s skyddsåtgärder.",
         "Status för Oxelösund (start Q2 2027) och Luleå (slutet av 2029).",
         "Byggentreprenad i Luleå efter att NCC lämnar – risk för förseningar och högre kostnader.",
-        "Sjukdomsfallen vid bygget i Luleå: när arbetsplatsen öppnar igen efter stoppet 9 december, arbetsmiljöutredningen och polisens förundersökning."
+        "Sjukdomsfallen vid bygget i Luleå: när arbetsplatsen öppnar igen efter stoppet 9 december, översynen av tidplanen (redovisas 28 januari), arbetsmiljöutredningen och polisens förundersökning."
       ],
       "events": [
         {
           "date": "2027-01-28",
-          "label": "Bokslutskommuniké 2026"
+          "label": "Bokslutskommuniké 2026 (inkl. översyn av tidplanen för Luleå)"
         }
       ],
       "analysts": {
@@ -1507,16 +1503,12 @@
       },
       "log": [
         {
-          "date": "2026-11-16",
-          "text": "SSAB har tecknat en ny syndikerad kreditfacilitet på 800 MEUR med fem års löptid och två möjliga förlängningar på ett år (12 nov). Den ersätter en facilitet på 700 MEUR från 2022 och stärker likviditetsreserven inför omställningen – ett stöd när Luleåprojektet möter motvind efter NCC:s uttåg. Hållningen står kvar som neutral."
+          "date": "2026-10-19",
+          "text": "Första analysen. Utgångsläge neutral: vinsten växer, balansräkningen är stark och EU-skyddet hjälper, men Q3 är säsongssvagt, Europa-efterfrågan är svag och analytikerna spretar kraftigt (78–145 kr). Handelsbanken höjde idag riktkursen 120 → 125 kr (köp). Rapporten 28 oktober avgör nästa steg."
         },
         {
           "date": "2026-10-28",
           "text": "Q3-rapporten i linje med förväntan: rörelseresultat 2 157 MSEK (konsensus 2 148) och EBITDA 3 259 MSEK (3 184), trots 810 MSEK i underhåll. Högre priser i Europa visar att EU:s skyddsåtgärder biter, och för Q4 väntas något högre priser men också högre råvarukostnader. Moody's gav investment grade (Baa2) och årets investeringar sänks till 11,2 mdr på grund av betalningstidpunkter. Stabilt men utan överraskning – hållningen står kvar som neutral. Nästa rapportdatum är inte känt ännu."
-        },
-        {
-          "date": "2026-10-19",
-          "text": "Första analysen. Utgångsläge neutral: vinsten växer, balansräkningen är stark och EU-skyddet hjälper, men Q3 är säsongssvagt, Europa-efterfrågan är svag och analytikerna spretar kraftigt (78–145 kr). Handelsbanken höjde idag riktkursen 120 → 125 kr (köp). Rapporten 28 oktober avgör nästa steg."
         },
         {
           "date": "2026-11-03",
@@ -1529,6 +1521,10 @@
         {
           "date": "2026-11-13",
           "text": "NCC lämnar bygget av SSAB:s nya stålverk i Luleå under nästa år, efter att parterna inte enats om nästa fas och riskfördelningen (12 nov). Kontraktsvärde och effekt på tidplanen har inte redovisats. Det ökar osäkerheten kring det stora omställningsprojektet men ändrar inte hållningen (neutral)."
+        },
+        {
+          "date": "2026-11-16",
+          "text": "SSAB har tecknat en ny syndikerad kreditfacilitet på 800 MEUR med fem års löptid och två möjliga förlängningar på ett år (12 nov). Den ersätter en facilitet på 700 MEUR från 2022 och stärker likviditetsreserven inför omställningen – ett stöd när Luleåprojektet möter motvind efter NCC:s uttåg. Hållningen står kvar som neutral."
         },
         {
           "date": "2026-12-03",
@@ -1545,6 +1541,10 @@
         {
           "date": "2026-12-10",
           "text": "SSAB stängde den 9 december hela byggarbetsplatsen för det nya stålverket på Svartön i Luleå på obestämd tid, enligt NSD (via Placera). Två delområden stängdes redan 8 december; nu omfattas även övriga byggområden, en gasstation samt lager- och logistikytor. Beslutet beskrivs som en försiktighetsåtgärd – inga nya gaslarm eller sjukdomsfall hade tillkommit. B-aktien föll 2,7 % under dagen (Direkt). Ett helt stopp utan återstartsdatum ökar risken för förseningar och merkostnader i Luleåprojektet (planerad start slutet av 2029). Hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Kompletterande om stoppet i Luleå (9 dec): SSAB beskriver det som en förebyggande åtgärd som gäller tills vidare och ska nu se över projektets tidplan; resultatet och eventuella konsekvenser redovisas med bokslutskommunikén 28 januari 2027. Mätningarna har hittills inte visat värden över gränsvärdena, enligt projektchefen Carl Orrling. Stoppet gäller bara bygget – den vanliga stålproduktionen i Luleå fortsätter. Att bolaget självt öppnar för en ny tidplan gör en försening av starten (planerad till slutet av 2029) mer sannolik. Hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -1562,6 +1562,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Placera/Direkt – SSAB ska göra översyn av tidsplan för nya stålverket i Luleå (9 dec 2026)",
+          "url": "https://www.placera.se/telegram/ssab-ska-gora-oversyn-av-tidsplan-for-nya-stalverket-i-lulea-ny-20261209"
+        },
         {
           "title": "Placera – Efter sjukdomsfall: SSAB stänger hela byggarbetsplatsen (9 dec 2026)",
           "url": "https://placera.se/nyheter/efter-sjukdomsfall-ssab-stanger-hela-byggarbetsplatsen-2026-12-09"
@@ -1589,10 +1593,6 @@
         {
           "title": "Placera – dagens aktierekommendationer (2026-11-03)",
           "url": "https://www.placera.se/nyheter/telia-kopstamplas-dagens-aktierekommendationer-2026-11-03"
-        },
-        {
-          "title": "Börskollen – SSAB riktkurser",
-          "url": "https://www.borskollen.se/aktie/ssab-b/riktkurs"
         }
       ]
     },
@@ -1707,10 +1707,6 @@
       },
       "log": [
         {
-          "date": "2026-11-16",
-          "text": "Kallelsen till extrastämman 7 december bekräftar oförändrade villkor: 7,94 kr kontant eller 1,567 nya B-aktier per D-aktie, en premie på 29 % mot kursen 23 oktober. Förslaget gäller 149,2 miljoner utestående D-aktier och kräver två tredjedelars majoritet, även bland D-aktierna. Stämman röstar också om att SBB accepterar PPI:s bud på Preservium Property, Origa Care och One Publicus (70 % i PPI-aktier, 30 % kontant). Inlösen ska vara klar i januari 2027 om förslaget går igenom. Hållningen står kvar som negativ."
-        },
-        {
           "date": "2026-10-19",
           "text": "Första analysen. Utgångsläge negativ med mycket hög risk: stor rabatt mot substansvärdet, men belåning på 54 %, räntetäckning 1,9x, stora förfall 2027 och börsens högsta blankning. Extrastämman 23 oktober (D-aktierna) och den uppskjutna Q3-rapporten 24 november avgör nästa steg."
         },
@@ -1731,6 +1727,10 @@
           "text": "SBB kallade den 12 november till den nya extrastämman om återköp och inlösen av D-aktierna; enligt bolagets kalender hålls den 7 december. Villkoren i kallelsen har inte gått att bekräfta – i oktober angav SBB att de skulle vara oförändrade (7,94 kr kontant eller 1,567 B-aktier per D-aktie). Hållningen står kvar som negativ."
         },
         {
+          "date": "2026-11-16",
+          "text": "Kallelsen till extrastämman 7 december bekräftar oförändrade villkor: 7,94 kr kontant eller 1,567 nya B-aktier per D-aktie, en premie på 29 % mot kursen 23 oktober. Förslaget gäller 149,2 miljoner utestående D-aktier och kräver två tredjedelars majoritet, även bland D-aktierna. Stämman röstar också om att SBB accepterar PPI:s bud på Preservium Property, Origa Care och One Publicus (70 % i PPI-aktier, 30 % kontant). Inlösen ska vara klar i januari 2027 om förslaget går igenom. Hållningen står kvar som negativ."
+        },
+        {
           "date": "2026-11-23",
           "text": "SBB:s valberedning inför årsstämman 2027 är utsedd (19 nov): Svein Oskar Stoknes (Aker Capital, ordförande), Ilija Batljan, Leif West (Dragfast), Erik Salén – som ersätter Arvid Svenssons representant – samt styrelseordföranden Lennart Sten. Ingen påverkan på case:t. Q3-rapporten kommer i morgon, 24 november; hållningen står kvar som negativ."
         },
@@ -1749,6 +1749,10 @@
         {
           "date": "2026-12-09",
           "text": "Extrastämman 7 december röstade åter nej till återköp och inlösen av D-aktierna. Stämman som helhet stödde förslaget (cirka 98 % av rösterna, 93 % av aktierna), men bland D-aktierna röstade bara cirka 24,5 miljoner ja mot 26,3 miljoner nej – omkring 48 % mot krävda två tredjedelar. Ja-rösterna ökade med 56 % jämfört med oktober. Stämman godkände däremot att SBB får acceptera PPI:s bud på andelarna i Preservium Property (cirka 35 %), Origa Care (cirka 34 %) och One Publicus (cirka 31 %); Preservium-affären kräver myndighetsgodkännanden. Styrelsen ska utvärdera nästa steg för kapitalstrukturen, och Ilija Batljan säger att processen nu är avslutad. Därmed faller den planerade tidplanen för återköp och inlösen. SBB kan inte köpa tillbaka D-aktier på marknaden förrän den uppskjutna hybridräntan (864 MSEK) är betald. Den förenklade kapitalstrukturen uteblir, så osäkerheten kring D-aktiens växande utdelningsrätt består. Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB från 1,38 till 1,28 % (positionsdatum 9 dec enligt FI:s register), två dagar efter att extrastämman sa nej till inlösen av D-aktierna. Under den senaste månaden har positionen gått ned från 1,50 %. Citadel är fortfarande tredje största publika blankare efter Samlyn (2,49 %) och Arrowstreet (1,99 %). FI visar bara en ny rad när positionen korsar ett tiondels steg, så exakt hur mycket som täckts mellan stegen syns inte. Hållningen står kvar som negativ."
         }
       ],
       "links": [
