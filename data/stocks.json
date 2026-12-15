@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "stocks": [
     {
       "id": "electrolux",
@@ -942,10 +942,6 @@
       ],
       "events": [
         {
-          "date": "2026-12-12",
-          "label": "Årsstämma i Sälen (utdelning 3,50 kr, avstämning 15 dec, utbetalning 18 dec)"
-        },
-        {
           "date": "2026-12-18",
           "label": "Delårsrapport Q1 2026/27"
         }
@@ -1011,6 +1007,10 @@
         {
           "date": "2026-12-10",
           "text": "Nordea höjde riktkursen från 195 till 225 kr med upprepad köp (8 dec). Banken lyfter rörelseresultatprognoserna för 2026/27–2027/28 med 2–3 % inför Q1-rapporten 18 december, räknar med att bokningarna växer omkring 3 % per år och med ungefär 12 % årlig EBIT-tillväxt fram till 2027/28; riktkursen motsvarar cirka 18 gånger EV/EBIT 2026/27. Det är den högsta riktkursen bland de bevakande bankerna och stödjer bilden av en stabil säsongsstart. Hållningen står kvar."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Årsstämman i Sälen 12 december beslutade helt enligt förslagen: utdelning 3,50 kr per aktie med avstämningsdag 15 december, omval av hela styrelsen med Anders Sundström som ordförande, samt bemyndiganden för styrelsen att emittera B-aktier motsvarande högst 10 % av aktierna och att återköpa egna B-aktier fram till nästa stämma. Inga överraskningar – fokus flyttas till Q1-rapporten 18 december."
         }
       ],
       "links": [
@@ -1028,10 +1028,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "Börskollen – SkiStar riktkurser",
-          "url": "https://www.borskollen.se/aktie/skistar/riktkurs"
-        },
         {
           "title": "Börskollen – SkiStar insynshandel",
           "url": "https://www.borskollen.se/aktie/skistar/insynshandel"
@@ -1059,6 +1055,10 @@
         {
           "title": "Placera – Nordea höjer riktkursen för Skistar till 225 kr (8 dec 2026)",
           "url": "https://www.placera.se/telegram/skistar-nordea-hojer-riktkursen-for-skistar-till-225-kronor-upprepar-kop-20261208"
+        },
+        {
+          "title": "Kommuniké från årsstämma i SkiStar AB (12 dec 2026)",
+          "url": "https://www.placera.se/pressmeddelanden/skistar-b-kommunike-fran-arsstamma-i-skistar-ab-20261212"
         }
       ]
     },
@@ -2580,10 +2580,6 @@
       ],
       "events": [
         {
-          "date": "2026-12-10",
-          "label": "Förhandling i Delaware om att avvisa aktieägarstämningen kring statens ägarandel"
-        },
-        {
           "date": "",
           "label": "Q4-rapport 2026 (väntas i slutet av januari, datum ej bekräftat)"
         }
@@ -2709,6 +2705,10 @@
         {
           "date": "2026-12-07",
           "text": "Aktien steg 4,2 % till 63,06 USD den 3 december på rapporten om Tesla-samtal, men föll 7,2 % till 58,51 USD den 4 december i en bred nedgång för chipaktier (Nvidia −8,5 %, Micron −6,8 %) efter en WSJ-artikel om OpenAI:s intäkter. Förhandlingen i Delaware om att avvisa aktieägarstämningen kring statens ägarandel är bekräftad till 10 december. Inga nya riktkursändringar. Hållningen står kvar som neutral med hög risk."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Förhandlingen i federal domstol i Delaware 10 december om att avvisa aktieägarstämningen kring statens ägarandel (Paisner mot Tan) hölls: advokater för Lutnick och vd Lip-Bu Tan yrkade att talan ska avvisas. Något beslut från domaren har inte rapporterats ännu, så den rättsliga osäkerheten kvarstår tills vidare."
         }
       ],
       "links": [
@@ -2718,10 +2718,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "FinanceFeeds – Intel faller 7 % och raderar Tesla-uppgången (5 dec 2026)",
-          "url": "https://financefeeds.com/intel-intc-stock-58-saturday-week-ahead-7-percent-drop-erases-tesla-talks-rally-bull-63-bear-57/"
-        },
         {
           "title": "Trefis – Why did Intel stock jump (2 dec 2026)",
           "url": "https://www.trefis.com/stock/intc/articles/630673/why-did-intel-stock-jump/2026-12-02"
@@ -2749,6 +2745,10 @@
         {
           "title": "Motley Fool – Why Intel stock fell today (24 nov 2026)",
           "url": "https://www.fool.com/investing/2026/11/24/why-intel-stock-fell-today/"
+        },
+        {
+          "title": "Bloomberg Law: Lutnick, Intel CEO Defend Trump’s Deal (10 dec 2026)",
+          "url": "https://news.bloomberglaw.com/esg/lutnick-intel-ceo-defend-trumps-deal-to-take-11-billion-stake"
         }
       ]
     }
