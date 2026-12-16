@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "stocks": [
     {
       "id": "electrolux",
@@ -99,6 +99,12 @@
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (6 nov 2026)",
         "targets": [
           {
+            "date": "2026-12-15",
+            "bank": "Barclays",
+            "rating": "Undervikt",
+            "target": 25
+          },
+          {
             "date": "2026-12-03",
             "bank": "JPMorgan",
             "rating": "Neutral",
@@ -133,12 +139,6 @@
             "bank": "JPMorgan",
             "rating": "Neutral",
             "target": 34
-          },
-          {
-            "date": "2026-10-23",
-            "bank": "Barclays",
-            "rating": "Undervikt",
-            "target": 23.1
           },
           {
             "date": "2026-10-15",
@@ -196,6 +196,10 @@
         {
           "date": "2026-12-03",
           "text": "JPMorgan höjer riktkursen från 34 till 35,50 kr med upprepad neutral (visas som dagens ändring på Börskollen 3 dec). AlphaValue/Baader Europe höjde samtidigt till köp (1 dec, enligt MarketScreener), utan angiven riktkurs. Två positiva justeringar, men konsensus är fortsatt neutral och hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Barclays höjde riktkursen från 23,10 till 25 kr men upprepar undervikt (15 dec) – fortfarande marknadens mest negativa bedömning, under aktiekursen. Styrelseledamoten Karin Overbeck köpte 14 000 B-aktier den 14 december och fördubblade därmed sitt innehav (pris ej angivet hos Börskollen). Ett insynsköp är en positiv signal, men konsensus är fortsatt neutral och hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -213,6 +217,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Börskollen – riktkurser Electrolux (Barclays 15 dec 2026)",
+          "url": "https://www.borskollen.se/aktie/electrolux/riktkurs"
+        },
         {
           "title": "Ad-hoc-news – AlphaValue/Baader höjer Electrolux till köp (2 dec 2026)",
           "url": "https://ad-hoc-news.de/boerse/news/nebenwerte/electrolux-stock-gets-buy-rating-from-alphavalue-baader-europe/70574159"
@@ -240,10 +248,6 @@
         {
           "title": "Börskollen – Electrolux riktkurser (okt 2026)",
           "url": "https://www.borskollen.se/aktie/electrolux/riktkurs"
-        },
-        {
-          "title": "Börskollen – dagens köp- och säljråd 11 nov 2026",
-          "url": "https://www.borskollen.se/nyheter/27/lista-dagens-kop-och-saljrad-fran-analytikerna-1794402003"
         }
       ]
     },
@@ -1753,6 +1757,10 @@
         {
           "date": "2026-12-11",
           "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB från 1,38 till 1,28 % (positionsdatum 9 dec enligt FI:s register), två dagar efter att extrastämman sa nej till inlösen av D-aktierna. Under den senaste månaden har positionen gått ned från 1,50 %. Citadel är fortfarande tredje största publika blankare efter Samlyn (2,49 %) och Arrowstreet (1,99 %). FI visar bara en ny rad när positionen korsar ett tiondels steg, så exakt hur mycket som täckts mellan stegen syns inte. Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB ytterligare, från 1,28 till 1,18 % (positionsdatum 14 dec enligt FI:s register). På en vecka har positionen gått från 1,38 % och på en månad från 1,50 %. Citadel är nu tredje största publika blankare efter Samlyn (2,49 %) och Arrowstreet (1,99 %), strax före WorldQuant (1,04 %). FI visar bara en ny rad när positionen korsar ett tiondels steg, så det exakta täckandet mellan stegen syns inte. Hållningen står kvar som negativ."
         }
       ],
       "links": [
@@ -2313,15 +2321,11 @@
         "Stora engångsposter gör att det rapporterade resultatet ligger långt under det justerade."
       ],
       "watch": [
-        "Extrastämman 15 december – röstningen om avknoppningen av Bergslagets Skogar (kräver 2/3 i varje aktieslag). Planerad registrering 31 mars 2027, därefter notering.",
+        "Registreringen av avknoppningen (planerad 31 mars 2027), x-dag 1 april och första handelsdag i Bergslagets Skogar.",
         "Prisutvecklingen i förpackningskvaliteter och Oulus uppkörning.",
         "Bokslutskommunikén 11 februari 2027."
       ],
       "events": [
-        {
-          "date": "2026-12-15",
-          "label": "Extra bolagsstämma om avknoppningen av Bergslagets Skogar"
-        },
         {
           "date": "2027-02-11",
           "label": "Bokslutskommuniké 2026"
@@ -2430,6 +2434,10 @@
         {
           "date": "2026-12-03",
           "text": "Nasdaq Derivatives har meddelat (25 nov) hur derivaten justeras för avknoppningen: varje A-aktie ger en A-aktie i Bergslagets Skogar och varje R-aktie en B-aktie, med x-dag 1 april 2027 och väntad första handelsdag 5 april. BlackRocks innehav gick under 5 % den 1 december (tidigare 5,02 %), enligt en flaggning 2 december. Inga nya riktkurser. Tidplanen för avknoppningen blir tydligare; hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Extrastämman 15 december godkände avknoppningen av de svenska skogstillgångarna till Bergslagets Skogar AB, med bolagsordning, vederlagsemission och minskning av överkursfonden. Styrelsen i Bergslagets Skogar blir sex ledamöter med Johan Trolle-Löwen som ordförande och Jannica Fagerholm som vice ordförande; revisor är Öhrlings PwC. Det sista stora formella hindret är därmed undanröjt och tidplanen med x-dag 1 april 2027 ligger fast. Hållningen står kvar som neutral."
         }
       ],
       "links": [
@@ -2447,6 +2455,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Resolutions of Stora Enso Oyj's Extraordinary General Meeting (15 dec 2026)",
+          "url": "https://www.prnewswire.co.uk/news-releases/resolutions-of-stora-enso-oyjs-extraordinary-general-meeting-302967819.html"
+        },
         {
           "title": "Stora Enso – flaggning BlackRock (1 dec 2026)",
           "url": "https://www.inderes.fi/en/releases/stora-enso-oyj-notification-of-change-in-holdings-according-to-chapter-9-section-10-of-the-finnish-securities-markets-act-1-december-2026"
@@ -2474,10 +2486,6 @@
         {
           "title": "Stora Enso – delårsrapport januari–september 2026 (Inderes)",
           "url": "https://www.inderes.fi/en/releases/stora-enso-interim-report-january-september-2026-introducing-bergslagets-skogar-while-building-a-stronger-stora-enso"
-        },
-        {
-          "title": "Placera – Stora Enso sämre än väntat (23 jul)",
-          "url": "https://www.placera.se/nyheter/stora-enso-samre-an-vantat-2026-07-23"
         }
       ]
     },
