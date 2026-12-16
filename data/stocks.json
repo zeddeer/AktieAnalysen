@@ -2759,6 +2759,225 @@
           "url": "https://news.bloomberglaw.com/esg/lutnick-intel-ceo-defend-trumps-deal-to-take-11-billion-stake"
         }
       ]
+    },
+    {
+      "id": "jm",
+      "name": "JM",
+      "shareClass": "",
+      "ticker": "JM",
+      "yahoo": "JM.ST",
+      "avanzaId": "",
+      "currency": "SEK",
+      "market": "Nasdaq Stockholm",
+      "sector": "Fastigheter · Bostadsutveckling",
+      "stance": "neutral",
+      "risk": "hög",
+      "thesis": "Vinstvändningen har börjat – försäljningen till konsumenter ökar, marginalerna stiger och balansräkningen är stark. Men marginalen är fortfarande långt från de goda åren, och var nionde aktie är utlånad till blankare.",
+      "summary": "JM är Sveriges största bostadsutvecklare med verksamhet i Stockholm, övriga Sverige, Norge och Finland. Efter flera svaga år syns en vändning: under januari–september 2026 ökade intäkterna till 8 305 MSEK (7 216) och rörelseresultatet till 390 MSEK (305), med en marginal på 4,7 % (4,2), allt enligt segmentsredovisningen. Antalet sålda bostäder steg till 2 166 (1 550) och kassaflödet från den löpande verksamheten vände till +1 275 MSEK (−391). Balansräkningen är stark med 55 % soliditet, en räntebärande nettoskuld på 2 612 MSEK och 4 707 MSEK i tillgänglig likviditet. 64 % av bostäderna i produktion är sålda eller reserverade, över det normala spannet 55–60 %. Samtidigt är marginalen långt från de över 2 mdr kr i rörelseresultat som JM tjänade 2021–2022, Norge och Finland ser svagare ut på kort sikt och ledningen varnar för att högre marknadsräntor och energikostnader kan dämpa bostadsmarknaden. Blankningen på 11,4 % visar att många tror att återhämtningen dröjer. Analytikerna är splittrade mellan köp och behåll med en snittriktkurs på 146 kr. Nästa test är bokslutskommunikén 3 februari 2027.",
+      "keyFigures": [
+        {
+          "label": "Intäkter jan–sep 2026",
+          "value": "8 305 MSEK",
+          "note": "7 216 året innan (segment)"
+        },
+        {
+          "label": "Rörelseresultat jan–sep",
+          "value": "390 MSEK",
+          "note": "Marginal 4,7 % (4,2)"
+        },
+        {
+          "label": "Rörelseresultat Q3",
+          "value": "107 MSEK",
+          "note": "59 året innan; konsensus 91"
+        },
+        {
+          "label": "Vinst per aktie jan–sep",
+          "value": "2,77 SEK",
+          "note": "1,29 året innan (segment); IFRS −0,62"
+        },
+        {
+          "label": "Kassaflöde löpande verksamhet jan–sep",
+          "value": "1 275 MSEK",
+          "note": "−391 året innan"
+        },
+        {
+          "label": "Sålda bostäder jan–sep",
+          "value": "2 166",
+          "note": "1 550 året innan; Q3 462 (562)"
+        },
+        {
+          "label": "Bostäder i produktion",
+          "value": "5 054",
+          "note": "64 % sålda/reserverade (normalt 55–60 %)"
+        },
+        {
+          "label": "Osålda färdigställda bostäder",
+          "value": "429",
+          "note": "532 året innan"
+        },
+        {
+          "label": "Soliditet",
+          "value": "55 %",
+          "note": "Segment; IFRS 30 %"
+        },
+        {
+          "label": "Räntebärande nettoskuld",
+          "value": "2 612 MSEK",
+          "note": "Inkl. pensionsskuld; 3 080 året innan"
+        },
+        {
+          "label": "Tillgänglig likviditet",
+          "value": "4 707 MSEK",
+          "note": "3 099 året innan"
+        },
+        {
+          "label": "Byggrätter",
+          "value": "35 300",
+          "note": "Varav 22 900 i balansräkningen"
+        },
+        {
+          "label": "Utdelning",
+          "value": "2,00 SEK",
+          "note": "≈ 1,5 % direktavkastning (Börskollen)"
+        },
+        {
+          "label": "Blankat",
+          "value": "11,4 %",
+          "note": "Börskollen 16 dec 2026 (10,66 % för en månad sedan)"
+        }
+      ],
+      "latestReport": {
+        "title": "Delårsrapport januari–september 2026",
+        "date": "2026-10-21",
+        "highlights": [
+          "Q3: intäkter 2 509 MSEK (2 137), något under förväntade 2 544 MSEK.",
+          "Q3: rörelseresultat 107 MSEK (59) mot väntade cirka 91 MSEK; marginal 4,3 % (2,8).",
+          "Q3: resultat före skatt 63 MSEK (14), vinst per aktie 0,57 kr (−0,10).",
+          "Q3: 462 sålda bostäder (562), under väntade 517; 440 produktionsstarter (296), under väntade 558.",
+          "Kassaflödet från den löpande verksamheten var 548 MSEK i Q3 (323).",
+          "Stockholm förbättrade marginalen till 5,4 % (2,3) och Norge till 7,6 % (5,8), medan Finland gick med förlust (−2,6 %).",
+          "Ledningen räknar med många produktionsstarter i Q4 och fler startade bostäder 2026 än 2025."
+        ]
+      },
+      "bull": [
+        "Rörelseresultatet steg 81 % i Q3 och slog förväntningarna – vändningen syns i siffrorna.",
+        "Stark balansräkning: 55 % soliditet, 4,7 mdr kr i likviditet och sjunkande nettoskuld.",
+        "Hög andel sålda bostäder i produktion (64 %) minskar risken i pågående projekt.",
+        "Stor byggrättsbank (35 300) ger hävstång om marknaden i Stockholm tar fart.",
+        "Kassaflödet har vänt kraftigt och JM säljer hyresrättsprojekt för att frigöra kapital.",
+        "Insiders har köpt aktier, senast styrelseledamoten Jenny Larsson i december."
+      ],
+      "bear": [
+        "Rörelsemarginalen på 4–5 % är långt från de goda åren; avkastningen på eget kapital är bara cirka 2 %.",
+        "Q3 visade färre sålda bostäder och färre produktionsstarter än väntat.",
+        "Norge och Finland väntas bli svagare på kort sikt, och Finland gick med förlust i Q3.",
+        "Högre marknadsräntor och energikostnader kan dämpa bostadsmarknaden.",
+        "Blankningen är hög (11,4 %) och stiger – JPMorgan Asset Management ökar.",
+        "Analytikerna är splittrade: två köp och två behåll bland de senaste riktkurserna."
+      ],
+      "watch": [
+        "Försäljningstakten till konsumenter och produktionsstarterna i Q4.",
+        "Om marginalen fortsätter mot de 7–8 % som optimistiska bedömare räknar med till 2027–2028.",
+        "Blankningens utveckling (11,4 %, JPMorgan Asset Management störst med 2,41 %).",
+        "Bokslutskommunikén 3 februari 2027 och utdelningsförslaget."
+      ],
+      "events": [
+        {
+          "date": "2027-02-03",
+          "label": "Bokslutskommuniké 2026"
+        }
+      ],
+      "analysts": {
+        "consensus": "Neutral",
+        "avgTarget": 146,
+        "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (16 dec 2026)",
+        "targets": [
+          {
+            "date": "2026-10-22",
+            "bank": "Handelsbanken",
+            "rating": "Behåll",
+            "target": 138
+          },
+          {
+            "date": "2026-10-21",
+            "bank": "DNB Carnegie",
+            "rating": "Behåll",
+            "target": 130
+          },
+          {
+            "date": "2026-10-21",
+            "bank": "SEB",
+            "rating": "Köp",
+            "target": 151
+          },
+          {
+            "date": "2026-08-31",
+            "bank": "SB1 Markets",
+            "rating": "Köp",
+            "target": 165
+          },
+          {
+            "date": "2026-01-26",
+            "bank": "ABG Sundal Collier",
+            "rating": "Behåll",
+            "target": 150
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2026-12-16",
+          "text": "Första analysen. Utgångsläge neutral med hög risk: vinstvändningen har börjat (Q3-rörelseresultatet steg till 107 MSEK och slog förväntan, kassaflödet har vänt och balansräkningen är stark), men marginalen är fortfarande låg, försäljningen och produktionsstarterna i Q3 blev lägre än väntat och blankningen ligger på 11,4 % och stiger. Den 15 december sålde JM tre hyresrättsprojekt i Lund (384 lägenheter) till KPA Pension för 1 131 MSEK, och den 16 december startade bygget av 102 bostadsrätter i Axelsberg i Stockholm. Styrelseledamoten Jenny Larsson köpte 1 000 aktier till 122,80 kr den 1 december. Citadel Advisors har ingen publik position i JM sedan januari 2026."
+        }
+      ],
+      "links": [
+        {
+          "title": "Börskollen – JM",
+          "url": "https://www.borskollen.se/aktie/jm-bygg"
+        },
+        {
+          "title": "JM – investerare",
+          "url": "https://www.jm.se/om-jm/investerare/"
+        },
+        {
+          "title": "Pressmeddelanden (MFN)",
+          "url": "https://mfn.se/all/a/jm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "JM – delårsrapport januari–september 2026 (PDF)",
+          "url": "https://storage.mfn.se/b024ac97-12f1-4006-be07-b9a107681b9a/jm-ab-interim-report-january-september-2026.pdf"
+        },
+        {
+          "title": "Placera – JM rapporterar högre rörelsevinst än väntat (21 okt 2026)",
+          "url": "https://www.placera.se/telegram/jm-jm-rapporterar-hogre-rorelsevinst-an-vantat-20261021"
+        },
+        {
+          "title": "EFN – JM överraskar med högre vinst (21 okt 2026)",
+          "url": "https://efn.se/jm-overraskar-med-hogre-vinst-farre-bostader-salda-an-vantat"
+        },
+        {
+          "title": "Börskollen – riktkurser JM",
+          "url": "https://www.borskollen.se/aktie/jm-bygg/riktkurs"
+        },
+        {
+          "title": "Börskollen – blankning JM",
+          "url": "https://www.borskollen.se/aktie/jm-bygg/blankning"
+        },
+        {
+          "title": "Börskollen – insynshandel JM",
+          "url": "https://www.borskollen.se/aktie/jm-bygg/insynshandel"
+        },
+        {
+          "title": "Börskollen – JM (nyheter och kalender)",
+          "url": "https://www.borskollen.se/bevakning/jm-bygg"
+        },
+        {
+          "title": "Börskollen – Di köpstämplar JM (14 sep 2026)",
+          "url": "https://www.borskollen.se/nyheter/27/di-kopstampel-pa-bostadsutvecklaren-ser-40-procents-uppsida"
+        }
+      ]
     }
   ]
 }
