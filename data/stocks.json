@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "stocks": [
     {
       "id": "electrolux",
@@ -873,9 +873,29 @@
       "sector": "Sällanköpsvaror · Resor & nöjen",
       "stance": "positiv",
       "risk": "låg",
-      "thesis": "Rekordår med stigande vinst och höjd utdelning. Bokningarna inför vintern pekar uppåt och analytikerna är eniga köpare.",
-      "summary": "Verksamhetsåret 2025/26 gav en omsättning på 4 954 MSEK (+8 %) och ett rörelseresultat på 872 MSEK (+11 %, +18 % exklusive reavinster). Vinsten per aktie blev 8,01 SEK och utdelningen föreslås höjas till 3,50 SEK (3,00). Soliditeten är 49 %. Bokningarna inför vintern 2026/27 ligger 3 % över fjolåret. Aktien handlas runt 20 gånger vinsten. Fjärde kvartalet är alltid förlustbringande eftersom det är sommar, så nästa riktiga test är vintersäsongen och Q1-rapporten den 18 december.",
+      "thesis": "Rekordår med stigande vinst och höjd utdelning. Vintern har fått en stark snöstart, bokningarna ligger 2 % över fjolåret och jul och nyår är i princip fullbokade.",
+      "summary": "Första kvartalet 2026/27 (sep–nov), som alltid är förlustbringande före säsongsstarten, blev något bättre än väntat: omsättningen steg 9 % till 256 MSEK och rörelseresultatet blev −475 MSEK (−478) mot väntade −487 MSEK. Kassaflödet från den löpande verksamheten ökade till 290 MSEK (254). Bokningarna för vintern 2026/27 ligger 2 % över fjolåret (3 % vid bokslutet) och drygt 80 % av den väntade boendekapaciteten är bokad; jul och nyår är i princip fullt. Snöinvesteringarna har gett effekt – redan 30 november fanns lika mycket snö som först 20 december i fjol. Bolaget satsar cirka 700 MSEK inför vintern 2027/28, varav 350 MSEK på snötillverkning, och en markförsäljning i Sälen väntas ge en reavinst på cirka 30 MSEK i Q3. Helåret 2025/26 gav 4 954 MSEK i omsättning, 872 MSEK i rörelseresultat och 8,01 SEK per aktie; utdelningen 3,50 SEK är beslutad. Nästa test är halvårsrapporten 17 mars, som täcker högsäsongen.",
       "keyFigures": [
+        {
+          "label": "Omsättning Q1 26/27",
+          "value": "256 MSEK",
+          "note": "+9 % (236); konsensus 254"
+        },
+        {
+          "label": "Rörelseresultat Q1 26/27",
+          "value": "−475 MSEK",
+          "note": "−478 i fjol; konsensus −487"
+        },
+        {
+          "label": "Kassaflöde löpande verks. Q1",
+          "value": "290 MSEK",
+          "note": "254 i fjol"
+        },
+        {
+          "label": "Vinterbokningar 26/27",
+          "value": "+2 %",
+          "note": "Förmedlat boende; drygt 80 % av kapaciteten bokad"
+        },
         {
           "label": "Omsättning 2025/26",
           "value": "4 954 MSEK",
@@ -887,29 +907,14 @@
           "note": "+11 % (+18 % exkl. reavinster)"
         },
         {
-          "label": "Vinst per aktie",
+          "label": "Vinst per aktie 2025/26",
           "value": "8,01 SEK",
           "note": "7,05 året innan"
         },
         {
-          "label": "Kassaflöde löpande verksamhet",
-          "value": "1 223 MSEK",
-          "note": "1 063 året innan"
-        },
-        {
-          "label": "Föreslagen utdelning",
+          "label": "Utdelning",
           "value": "3,50 SEK",
-          "note": "≈ 2,1 % direktavkastning"
-        },
-        {
-          "label": "Soliditet",
-          "value": "49 %",
-          "note": "45 % året innan"
-        },
-        {
-          "label": "Vinterbokningar 26/27",
-          "value": "+3 %",
-          "note": "Förmedlat boende"
+          "note": "Beslutad 12 dec, utbetald 18 dec"
         },
         {
           "label": "Blankat",
@@ -918,36 +923,45 @@
         }
       ],
       "latestReport": {
-        "title": "Bokslutskommuniké sep 2025 – aug 2026",
-        "date": "2026-09-30",
+        "title": "Delårsrapport Q1 sep–nov 2026",
+        "date": "2026-12-18",
         "highlights": [
-          "Q4 (sommar): omsättning 292 MSEK (+29 %), rörelseresultat −274 MSEK (−310).",
-          "Organisk tillväxt 5 % för helåret.",
-          "Utdelningen motsvarar 44 % av vinsten efter skatt.",
-          "Aktien steg 3,3 % på rapportdagen."
+          "Omsättningen steg 9 % till 256 MSEK (236), strax över väntade 254 MSEK.",
+          "Rörelseresultatet blev −475 MSEK (−478), 12 MSEK bättre än väntat (Placera).",
+          "Resultat efter skatt −404 MSEK (−395); resultat per aktie −5,15 SEK (−5,04).",
+          "Kassaflödet från den löpande verksamheten ökade till 290 MSEK (254).",
+          "Vinterbokningarna ligger 2 % över fjolåret; jul och nyår i princip fullbokade.",
+          "Cirka 700 MSEK investeras inför vintern 2027/28, varav 350 MSEK i snötillverkning; markförsäljning i Sälen ger cirka 30 MSEK i reavinst i Q3."
         ]
       },
       "bull": [
         "Stigande vinst och utdelning – tydlig trend.",
-        "Starkt kassaflöde och god soliditet.",
-        "Bokningarna inför vintern pekar uppåt.",
-        "Samtliga bevakande analytiker har köp (riktkurser 190–205 SEK)."
+        "Snöinvesteringarna ger effekt: 75 % av säsongens snövolym lagd tidigt, jul och nyår i princip fullbokade.",
+        "Q1 något bättre än väntat och starkare kassaflöde.",
+        "Starkt kassaflöde och god soliditet (49 % vid bokslutet).",
+        "Samtliga bevakande analytiker har köp (riktkurser 190–225 SEK)."
       ],
       "bear": [
         "Väderberoende – snöfattig eller kort säsong slår direkt mot resultatet.",
+        "Bokningsökningen har mattats från +3 % till +2 %.",
         "Konsumentkänslig vid svagare ekonomi.",
         "Värderingen (≈ 20 gånger vinsten) prisar redan in en del tillväxt.",
-        "Bokningsökningen på 3 % är måttlig."
+        "Investeringar på cirka 700 MSEK inför 2027/28 håller uppe kapitalbindningen."
       ],
       "watch": [
-        "Snöläget och säsongsstarten i november–december.",
-        "Q1 18 dec: tidiga vinterintäkter och bokningsläge.",
-        "Utdelningsbeslut på årsstämman i december."
+        "Beläggningen under jul, nyår och sportlov.",
+        "Halvårsrapporten 17 mars 2027 (högsäsongen dec–feb).",
+        "Analytikernas riktkurser efter Q1.",
+        "Reavinsten på cirka 30 MSEK från markförsäljningen i Sälen (Q3)."
       ],
       "events": [
         {
-          "date": "2026-12-18",
-          "label": "Delårsrapport Q1 2026/27"
+          "date": "2027-03-17",
+          "label": "Halvårsrapport sep 2026 – feb 2027"
+        },
+        {
+          "date": "2027-06-17",
+          "label": "Delårsrapport Q3 2026/27"
         }
       ],
       "analysts": {
@@ -1015,6 +1029,10 @@
         {
           "date": "2026-12-15",
           "text": "Årsstämman i Sälen 12 december beslutade helt enligt förslagen: utdelning 3,50 kr per aktie med avstämningsdag 15 december, omval av hela styrelsen med Anders Sundström som ordförande, samt bemyndiganden för styrelsen att emittera B-aktier motsvarande högst 10 % av aktierna och att återköpa egna B-aktier fram till nästa stämma. Inga överraskningar – fokus flyttas till Q1-rapporten 18 december."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Q1-rapporten (18 dec) blev något bättre än väntat: omsättning 256 MSEK (+9 %) och rörelseresultat −475 MSEK mot väntade −487. Kassaflödet steg till 290 MSEK. Bokningarna för vintern ligger 2 % över fjolåret (3 % i september), jul och nyår är i princip fullbokade och snöläget är bättre än i fjol tack vare snöinvesteringarna. Cirka 700 MSEK investeras inför 2027/28. Inget som ändrar tesen – hållningen står kvar som positiv med låg risk."
         }
       ],
       "links": [
@@ -1032,6 +1050,18 @@
         }
       ],
       "sources": [
+        {
+          "title": "SkiStar – finansiell kalender",
+          "url": "https://investor.skistar.com/en/finansiellt/finansiell-kalender"
+        },
+        {
+          "title": "Placera – Skistar redovisar bättre rörelseresultat än väntat (18 dec 2026)",
+          "url": "https://www.placera.se/nyheter/skistar-redovisar-battre-rorelseresultat-an-vantat-2026-12-18"
+        },
+        {
+          "title": "SkiStar – delårsrapport sep–nov 2026 (GlobeNewswire, 18 dec 2026)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424172/0/sv/skistar-ab-del%C3%A5rsrapport-september-2026-november-2026.html"
+        },
         {
           "title": "Börskollen – SkiStar insynshandel",
           "url": "https://www.borskollen.se/aktie/skistar/insynshandel"
@@ -1051,18 +1081,6 @@
         {
           "title": "Placera – Skistars HR-direktör Camilla Sundqvist köper aktier (17 nov 2026)",
           "url": "https://www.placera.se/telegram/skistar-skistars-hr-direktor-camilla-sundqvist-koper-aktier-for-drygt-0-2-miljoner-kronor-20261117"
-        },
-        {
-          "title": "SkiStar – Nu öppnar SkiStar vintersäsongen (19 nov 2026)",
-          "url": "https://www.mynewsdesk.com/se/skistar_ab/news/nu-oeppnar-skistar-vintersaesongen-saa-ser-snoelaeget-ut-paa-destinationerna-515181"
-        },
-        {
-          "title": "Placera – Nordea höjer riktkursen för Skistar till 225 kr (8 dec 2026)",
-          "url": "https://www.placera.se/telegram/skistar-nordea-hojer-riktkursen-for-skistar-till-225-kronor-upprepar-kop-20261208"
-        },
-        {
-          "title": "Kommuniké från årsstämma i SkiStar AB (12 dec 2026)",
-          "url": "https://www.placera.se/pressmeddelanden/skistar-b-kommunike-fran-arsstamma-i-skistar-ab-20261212"
         }
       ]
     },
@@ -1078,8 +1096,8 @@
       "sector": "Hälsovård · Läkemedel",
       "stance": "positiv",
       "risk": "medel",
-      "thesis": "Lönsamt läkemedelsbolag med 4,4 mdr SEK i kassan, växande produktförsäljning och royalties från USA. Den stora händelsen är FDA:s beslut om Oclaiz den 18 december, efter två avslag på grund av en tillverkare.",
-      "summary": "Camurus levererade ett starkt tredje kvartal: intäkterna steg 28 % till 724 MSEK och rörelseresultatet 40 % till 322 MSEK, trots att inga milstolpsintäkter kom in. Produktförsäljningen nådde rekordhöga 582 MSEK och Brixadi-royaltyn från USA steg 23 % till 137 MSEK, även om royaltyn enligt DI var något svagare än väntat. Efter nio månader ligger rörelseresultatet nu över fjolåret (783 mot 761 MSEK), och bolaget räknar med att hamna i den övre halvan av prognosen på 2,6–2,9 mdr SEK i intäkter och 0,9–1,2 mdr SEK i rörelseresultat. Q4 får dessutom en milstolpe på 15 MUSD när Brixadi passerat sin första försäljningsnivå. Kassan har växt till 4,4 mdr SEK. Den största osäkerheten är fortsatt Oclaiz (CAM2029) mot akromegali i USA. FDA avslog ansökan i oktober 2024 och igen den 10 juni 2026, båda gångerna på grund av tillverkningen hos en extern kontraktstillverkare och inte på grund av data. Den nya ansökan granskas med måldatum 18 december 2026. Produkten, som heter Oczyesa utanför USA, är godkänd i EU, Storbritannien, Australien och Kanada. Analytikerna är unisont positiva.",
+      "thesis": "Lönsamt läkemedelsbolag med 4,4 mdr SEK i kassan, växande produktförsäljning och royalties från USA. FDA sa nej till Oclaiz för tredje gången (18 dec) – åter på grund av en extern tillverkare – och bolaget byter nu till en amerikansk tillverkare inför en ny ansökan.",
+      "summary": "Camurus levererade ett starkt tredje kvartal: intäkterna steg 28 % till 724 MSEK och rörelseresultatet 40 % till 322 MSEK, trots att inga milstolpsintäkter kom in. Produktförsäljningen nådde rekordhöga 582 MSEK och Brixadi-royaltyn från USA steg 23 % till 137 MSEK. Bolaget räknar med att hamna i den övre halvan av prognosen på 2,6–2,9 mdr SEK i intäkter och 0,9–1,2 mdr SEK i rörelseresultat, och Q4 får en milstolpe på 15 MUSD från Brixadi. Kassan har växt till 4,4 mdr SEK. Den 18 december kom ett tredje avslag (complete response letter) från FDA för Oclaiz (CAM2029) mot akromegali. Skälet är återigen olösta inspektionsanmärkningar hos den europeiska kontraktstillverkaren; FDA hade inga invändningar mot effekt, säkerhet eller produktkvalitet. Camurus har redan lämnat in underlag för att i stället använda en amerikansk tillverkare (inklusive bioekvivalensdata), men det granskades inte i denna omgång. En uppdaterad ansökan ska lämnas inom kort och granskningstiden blir två eller sex månader beroende på hur FDA klassar den – ett godkännande i USA skjuts alltså in i 2027. Produkten, som heter Oczyesa utanför USA, är godkänd i EU, Storbritannien, Australien och Kanada. Nästa stora besked är SORENTO-studien (CAM2029 mot GEP-NET) under Q1 2027.",
       "keyFigures": [
         {
           "label": "Intäkter Q3",
@@ -1142,37 +1160,28 @@
       "bull": [
         "Hög lönsamhet (≈ 44 % rörelsemarginal i Q3) och 4,4 mdr SEK i kassan ger stor frihet.",
         "Rekordhög produktförsäljning (+28 %) och växande USA-royalty – utan hjälp av milstolpar.",
-        "Bolaget väntar sig nu den övre halvan av helårsprognosen, och Q4 får en milstolpe på 15 MUSD från Brixadi.",
-        "FDA:s avslag har båda gångerna gällt tillverkningen, inte data. Kontraktstillverkaren säger sig ha åtgärdat anmärkningarna.",
+        "Bolaget väntar sig den övre halvan av helårsprognosen, och Q4 får en milstolpe på 15 MUSD från Brixadi.",
+        "Alla tre FDA-avslagen har gällt tillverkningen, inte data. Med en amerikansk tillverkare kan en ny ansökan granskas på två eller sex månader.",
         "Oczyesa har godkännanden i EU, Storbritannien, Australien och Kanada.",
-        "Samarbetet med Lilly och starten av fas 2b för CAM2056 mot fetma stärker pipelinen.",
-        "Samtliga registrerade analytiker på Börskollen har köp."
+        "SORENTO-resultatet (GEP-NET) i Q1 2027 kan bli en positiv kurskatalysator; enligt Börsvärlden påverkas den ansökningstidplanen bara begränsat.",
+        "Samarbetet med Lilly och fas 2b för CAM2056 mot fetma stärker pipelinen."
       ],
       "bear": [
-        "Ett tredje avslag från FDA den 18 december vore ett tungt bakslag (och en tredje försening).",
+        "Tredje avslaget från FDA (18 dec): lanseringen i USA skjuts in i 2027 och förtroendet för tillverkningskedjan har fått sig en törn.",
+        "Bytet till en amerikansk tillverkare är inte granskat än – ny risk för förseningar.",
         "Brixadi-royaltyn växte långsammare i Q3 (+23 %) än i Q2 (+42 %) och var under förväntan enligt DI.",
         "Beroende av få produkter och av royalties från USA.",
         "Milstolpsintäkterna svänger mycket mellan kvartalen.",
-        "Aktien har stigit kraftigt sedan maj, så mycket gott är redan inprisat.",
-        "Blankningen ligger kring 4,6 %."
+        "Blankningen ligger kring 4,2 %."
       ],
       "watch": [
-        "FDA:s beslut om Oclaiz, måldatum 18 december 2026.",
-        "Analytikernas riktkursjusteringar efter Q3-rapporten.",
-        "Brixadi-royaltyns tillväxttakt i Q4 – planar den ut?",
+        "När den uppdaterade Oclaiz-ansökan lämnas in och om FDA ger två eller sex månaders granskning (nytt måldatum).",
+        "Kursreaktionen och analytikernas riktkursjusteringar efter avslaget.",
         "SORENTO fas 3 (CAM2029 mot GEP-NET) – resultat väntas Q1 2027; Danske Bank ser 25–30 % kursuppsida vid positivt utfall.",
-        "Lansering och prissättning av Oczyesa i Kanada (ingen tidpunkt meddelad)."
+        "Brixadi-royaltyns tillväxttakt i Q4 – planar den ut?",
+        "Bokslutskommunikén och prognosen för 2027."
       ],
-      "events": [
-        {
-          "date": "2026-12-18",
-          "label": "FDA:s måldatum för Oclaiz (CAM2029) mot akromegali"
-        },
-        {
-          "date": "2026-12-21",
-          "label": "Tas in i Stoxx Europe 600 (indexombalansering)"
-        }
-      ],
+      "events": [],
       "analysts": {
         "consensus": "Köp",
         "avgTarget": 868.8,
@@ -1274,6 +1283,10 @@
         {
           "date": "2026-12-03",
           "text": "Nordea sänkte riktkursen marginellt från 965 till 960 kr med upprepad köp (3 dec). Banken sänker prognosen för produktintäkterna 2027 med 8 % på grund av en senare amerikansk lansering av CAM2029 och lägre väntad intäkt per Buvidal-patient, och högre investeringar tynger resultatet 2027–2028; effekten på det långsiktiga värdet bedöms som liten. Nordea ser samtidigt uppsida inom opioidberoende och i fetmasamarbetet med Eli Lilly. Camurus tas dessutom in i Stoxx Europe 600 vid ombalanseringen 21 december (2 dec), vilket kan ge indexköp. Hållningen står kvar som positiv; FDA-beslutet 18 december är fortsatt den stora risken."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "FDA har för tredje gången sagt nej till Oclaiz (CAM2029) mot akromegali – beskedet kom fredag 18 december. Skälet är olösta inspektionsanmärkningar hos den europeiska kontraktstillverkaren; inga invändningar mot effekt, säkerhet eller kvalitet. Camurus har redan bytt till en amerikansk tillverkare (underlaget granskades inte i denna omgång) och lämnar in en uppdaterad ansökan inom kort, med två eller sex månaders granskning. Aktien stängde på 826 kr före beskedet. Det är ett bakslag för USA-lanseringen, men kärnaffären och kassan påverkas inte och problemet gäller fortfarande tillverkningen, inte läkemedlet – hållningen står kvar som positiv med medelrisk. Camurus tas samtidigt in i Stoxx Europe 600 från i dag."
         }
       ],
       "links": [
@@ -1291,6 +1304,18 @@
         }
       ],
       "sources": [
+        {
+          "title": "RTTNews – Camurus: FDA issues CRL for CAM2029 (21 dec 2026)",
+          "url": "https://rttnews.com/3724565/camurus-fda-issues-crl-for-nda-for-cam2029-to-submit-updated-application-shortly.aspx"
+        },
+        {
+          "title": "Reuters/Yahoo – US FDA declines to approve Camurus' drug again (18 dec 2026)",
+          "url": "https://finance.yahoo.com/healthcare/articles/us-fda-declines-approve-camurus-235402983.html"
+        },
+        {
+          "title": "Börsvärlden – Camurus får CRL från FDA för CAM2029 (21 dec 2026)",
+          "url": "https://borsvarlden.com/artiklar/camurus-far-crl-fran-fda-for-cam2029-lamnar-snart-in-uppdaterad-ansokan"
+        },
         {
           "title": "Börsvärlden – Camurus tar plats i Stoxx Europe 600 (2 dec 2026)",
           "url": "https://borsvarlden.com/artiklar/camurus-tar-plats-i-stoxx-europe-600-zealand-pharma-och-tomra-aker-ur"
@@ -1310,18 +1335,6 @@
         {
           "title": "Camurus presenterar på Jefferies Global Healthcare Conference (Inderes, 11 nov 2026)",
           "url": "https://www.inderes.fi/en/releases/camurus-ab-camurus-to-present-at-jefferies-global-healthcare-conference-2"
-        },
-        {
-          "title": "Börskollen – Jefferies höjer Camurus till 870 kr (13 nov 2026)",
-          "url": "https://borskollen.se/aktie/camurus"
-        },
-        {
-          "title": "Camurus – IHE-studie om samhällskostnader vid opioidberoende i Storbritannien (9 nov 2026)",
-          "url": "https://www.camurus.com/media/press-releases/2026/ihe-and-camurus-study-indicates-substantial-societal-cost-reductions-associated-with-opioid-dependence-treatment-in-the-uk/"
-        },
-        {
-          "title": "Börskollen – Camurus nyheter (Nordea och DNB Carnegie höjer, 6 nov 2026)",
-          "url": "https://www.borskollen.se/aktie/camurus/nyheter"
         }
       ]
     },
@@ -1425,6 +1438,12 @@
         "avgTarget": 113.71,
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (spann 78–145 kr)",
         "targets": [
+          {
+            "date": "2026-12-16",
+            "bank": "Oddo BHF",
+            "rating": "Outperform",
+            "target": 122
+          },
           {
             "date": "2026-12-03",
             "bank": "JPMorgan",
@@ -1549,6 +1568,10 @@
         {
           "date": "2026-12-11",
           "text": "Kompletterande om stoppet i Luleå (9 dec): SSAB beskriver det som en förebyggande åtgärd som gäller tills vidare och ska nu se över projektets tidplan; resultatet och eventuella konsekvenser redovisas med bokslutskommunikén 28 januari 2027. Mätningarna har hittills inte visat värden över gränsvärdena, enligt projektchefen Carl Orrling. Stoppet gäller bara bygget – den vanliga stålproduktionen i Luleå fortsätter. Att bolaget självt öppnar för en ny tidplan gör en försening av starten (planerad till slutet av 2029) mer sannolik. Hållningen står kvar som neutral."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Oddo sänkte riktkursen från 126 till 122 kr med upprepad outperform (16 dec). En liten justering; hållningen står kvar som neutral i väntan på översynen av Luleå-tidplanen 28 januari."
         }
       ],
       "links": [
@@ -1566,6 +1589,10 @@
         }
       ],
       "sources": [
+        {
+          "title": "Börskollen – Analytikerkåren 16 dec 2026 (Oddo sänker SSAB)",
+          "url": "https://www.borskollen.se/nyheter/27/analytikerkaren-har-ar-aktierna-vi-satter-kop-och-salj-pa-idag-1797426001"
+        },
         {
           "title": "Placera/Direkt – SSAB ska göra översyn av tidsplan för nya stålverket i Luleå (9 dec 2026)",
           "url": "https://www.placera.se/telegram/ssab-ska-gora-oversyn-av-tidsplan-for-nya-stalverket-i-lulea-ny-20261209"
@@ -1593,10 +1620,6 @@
         {
           "title": "Börsvärlden – SSAB tecknar ny kreditfacilitet på 800 MEUR (12 nov 2026)",
           "url": "https://borsvarlden.com/artiklar/ssab-tecknar-ny-kreditfacilitet-pa-800-miljoner-euro"
-        },
-        {
-          "title": "Placera – dagens aktierekommendationer (2026-11-03)",
-          "url": "https://www.placera.se/nyheter/telia-kopstamplas-dagens-aktierekommendationer-2026-11-03"
         }
       ]
     },
@@ -1908,6 +1931,7 @@
         "Ingen utdelning."
       ],
       "watch": [
+        "Extrastämman om försäljningen av Chengdu och 75 % av Gent till Geely (datum ej meddelat) – närståendeaffär där Geely är huvudägare.",
         "Kassaflödet i Q4 – vänder det när lagret och EX60-produktionen normaliseras?",
         "EX60-leveranser per kvartal mot orderboken på över 50 000 bilar.",
         "Effekten av sparpaketet och omstruktureringskostnaden på cirka 600 MSEK i Q4.",
@@ -1919,6 +1943,10 @@
         {
           "date": "2027-02-04",
           "label": "Bokslutskommuniké 2026"
+        },
+        {
+          "date": "",
+          "label": "Extrastämma om fabriksaffärerna med Geely (datum ej meddelat)"
         }
       ],
       "analysts": {
@@ -1926,6 +1954,12 @@
         "avgTarget": 13.58,
         "avgTargetNote": "Snitt senaste 4 mån enligt Börskollen (inkluderar äldre riktkurser före Q3)",
         "targets": [
+          {
+            "date": "2026-12-16",
+            "bank": "HSBC",
+            "rating": "Behåll",
+            "target": 9.5
+          },
           {
             "date": "2026-10-30",
             "bank": "Citi",
@@ -2010,6 +2044,10 @@
         {
           "date": "2026-12-07",
           "text": "Blankning: Citadel Advisors är ny publik blankare med 0,52 % av aktierna (positionsdatum 3 dec enligt FI:s register). Den totala publika blankningen är 4,02 % fördelad på tre aktörer (Finwire 4 dec). Citadel Advisors hade senast en publik position i Volvo Cars i oktober 2025. FI visar bara en ny rad när positionen korsar ett tiondels steg. Ännu en aktör som spelar på nedgång stämmer med den negativa hållningen, som står kvar."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Volvo Cars bekräftade 15 december samtal med Geely om fabrikerna i Gent och Chengdu, och 18 december kom avtalen: fabriken i Chengdu säljs till ett Geely Auto-bolag för cirka 1,43 mdr yuan (≈ 2,25 mdr kr) som betalas i tre delar under 2027, och 75 % av Gent-fabriken går till ett samägt bolag där Geely tar 75 % till ett preliminärt aktievärde på 343 MEUR (≈ 3,9 mdr kr) med tillträde runt juni 2027. Volvo fortsätter bygga bilar i båda fabrikerna som kontraktskund. Affärerna kräver bland annat godkännande på en extrastämma. De sänker fasta kostnader och kapitalbindning, men visar också hur pressad situationen är. HSBC sänkte 16 december riktkursen från 15 till 9,50 kr (behåll). Hållningen står kvar som negativ."
         }
       ],
       "links": [
@@ -2023,6 +2061,18 @@
         }
       ],
       "sources": [
+        {
+          "title": "Börskollen – Analytikerkåren 16 dec 2026 (HSBC sänker Volvo Cars)",
+          "url": "https://www.borskollen.se/nyheter/27/analytikerkaren-har-ar-aktierna-vi-satter-kop-och-salj-pa-idag-1797426001"
+        },
+        {
+          "title": "Evertiq – Volvo Cars confirms talks over Ghent and Chengdu plants (15 dec 2026)",
+          "url": "https://evertiq.com/news/2026-12-15-volvo-cars-confirms-talks-over-ghent-and-chengdu-plants"
+        },
+        {
+          "title": "Electrive – Geely acquires Volvo's Chengdu plant and majority stake in Ghent (18 dec 2026)",
+          "url": "https://electrive.com/2026/12/18/geely-acquires-volvos-chengdu-plant-and-majority-stake-in-ghent-factory"
+        },
         {
           "title": "Placera – Citadel Advisors ny publik blankare i Volvo Cars (4 dec 2026)",
           "url": "https://www.placera.se/telegram/volvo-car-citadel-advisors-ny-publik-blankare-i-volvo-cars-20261204"
@@ -2042,18 +2092,6 @@
         {
           "title": "Placera – Volvo Cars vänder till förlust (2026-10-23)",
           "url": "https://www.placera.se/nyheter/volvo-cars-vander-till-forlust-omsattningen-rasar-2026-10-23"
-        },
-        {
-          "title": "HurBra – Volvo Cars rapport Q3 2026",
-          "url": "https://hurbra.se/volvo-cars-rapport-q3-2026/"
-        },
-        {
-          "title": "Börsvärlden – Deutsche Bank sänker till 13 kr",
-          "url": "https://borsvarlden.com/artiklar/deutsche-bank-sanker-riktkursen-for-volvo-cars-till-13-kronor-upprepar-behall"
-        },
-        {
-          "title": "Placera – Nordea sänker prognoserna för Volvo Cars",
-          "url": "https://www.placera.se/nyheter/nordea-sanker-prognoserna-rejalt-for-volvo-cars-2026-10-13"
         }
       ]
     },
@@ -2598,6 +2636,12 @@
         "avgTargetNote": "Snitt av de 11 riktkurserna som listas här. Konsensus enligt 24/7 Wall St: 90,65 USD (49 analytiker); TradingKey anger 91,99 USD (spann 63–160).",
         "targets": [
           {
+            "date": "2026-12-18",
+            "bank": "Wells Fargo",
+            "rating": "Neutral (Equal Weight)",
+            "target": 50
+          },
+          {
             "date": "2026-11-17",
             "bank": "KeyBanc",
             "rating": "Köp (Overweight)",
@@ -2717,6 +2761,10 @@
         {
           "date": "2026-12-15",
           "text": "Förhandlingen i federal domstol i Delaware 10 december om att avvisa aktieägarstämningen kring statens ägarandel (Paisner mot Tan) hölls: advokater för Lutnick och vd Lip-Bu Tan yrkade att talan ska avvisas. Något beslut från domaren har inte rapporterats ännu, så den rättsliga osäkerheten kvarstår tills vidare."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Volatil vecka: Intel steg 9,2 % torsdag 17 december (enligt Finviz drivet av ett kapslingssamarbete med Toray Engineering och förhoppningar kring handeln USA–Kina) och föll sedan 2,8 % före börsöppning fredag 18 december, när Microns svagare guidning drog ned halvledarsektorn. Samma dag sänkte Wells Fargo riktkursen från 80 till 50 USD med neutral (equal weight) – en av marknadens lägsta. Hållningen står kvar som neutral med hög risk."
         }
       ],
       "links": [
@@ -2726,6 +2774,14 @@
         }
       ],
       "sources": [
+        {
+          "title": "Unusual Whales – Intel rises in chip rally (17 dec 2026)",
+          "url": "https://unusualwhales.com/news/intel-stock-rises-chip-rally-second-day-2026-12-17"
+        },
+        {
+          "title": "Finviz – Why is Intel stock falling today (18 dec 2026)",
+          "url": "https://finviz.com/news/435194/why-is-intel-stock-falling-today"
+        },
         {
           "title": "Trefis – Why did Intel stock jump (2 dec 2026)",
           "url": "https://www.trefis.com/stock/intc/articles/630673/why-did-intel-stock-jump/2026-12-02"
@@ -2749,14 +2805,6 @@
         {
           "title": "IBTimes – Intel shares fall despite 18A customer",
           "url": "https://www.ibtimes.com.au/intel-shares-fall-18a-foundry-customer-pc-business-1879068"
-        },
-        {
-          "title": "Motley Fool – Why Intel stock fell today (24 nov 2026)",
-          "url": "https://www.fool.com/investing/2026/11/24/why-intel-stock-fell-today/"
-        },
-        {
-          "title": "Bloomberg Law: Lutnick, Intel CEO Defend Trump’s Deal (10 dec 2026)",
-          "url": "https://news.bloomberglaw.com/esg/lutnick-intel-ceo-defend-trumps-deal-to-take-11-billion-stake"
         }
       ]
     },
