@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "stocks": [
     {
       "id": "electrolux",
@@ -2048,6 +2048,10 @@
         {
           "date": "2026-12-21",
           "text": "Volvo Cars bekräftade 15 december samtal med Geely om fabrikerna i Gent och Chengdu, och 18 december kom avtalen: fabriken i Chengdu säljs till ett Geely Auto-bolag för cirka 1,43 mdr yuan (≈ 2,25 mdr kr) som betalas i tre delar under 2027, och 75 % av Gent-fabriken går till ett samägt bolag där Geely tar 75 % till ett preliminärt aktievärde på 343 MEUR (≈ 3,9 mdr kr) med tillträde runt juni 2027. Volvo fortsätter bygga bilar i båda fabrikerna som kontraktskund. Affärerna kräver bland annat godkännande på en extrastämma. De sänker fasta kostnader och kapitalbindning, men visar också hur pressad situationen är. HSBC sänkte 16 december riktkursen från 15 till 9,50 kr (behåll). Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Blankning: Citadel Advisors har ökat sin korta position i Volvo Cars från 0,52 till 0,60 % (positionsdatum 18 december enligt FI:s register) – samma dag som fabriksaffärerna med Geely offentliggjordes. Citadel är nu näst största publika blankare efter BlackRock (0,92 %). FI visar bara en ny rad när en position korsar ett tiondels steg, så den exakta nivån inom steget syns inte."
         }
       ],
       "links": [
