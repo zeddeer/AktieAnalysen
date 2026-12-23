@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stocks": [
     {
       "id": "electrolux",
@@ -1784,6 +1784,10 @@
         {
           "date": "2026-12-16",
           "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB ytterligare, från 1,28 till 1,18 % (positionsdatum 14 dec enligt FI:s register). På en vecka har positionen gått från 1,38 % och på en månad från 1,50 %. Citadel är nu tredje största publika blankare efter Samlyn (2,49 %) och Arrowstreet (1,99 %), strax före WorldQuant (1,04 %). FI visar bara en ny rad när positionen korsar ett tiondels steg, så det exakta täckandet mellan stegen syns inte. Hållningen står kvar som negativ."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB igen, från 1,18 till 1,09 % (positionsdatum 21 december enligt FI:s register). Positionen har nu sjunkit varje vecka i december, från 1,49 % den 26 november. Citadel är fortfarande en av flera publika blankare kring 1 % (Samlyn 2,49 %, Arrowstreet 1,99 %, WorldQuant 1,10 %). FI visar bara en ny rad när en position korsar ett tiondels steg, så den exakta nivån inom steget syns inte."
         }
       ],
       "links": [
@@ -2052,6 +2056,10 @@
         {
           "date": "2026-12-22",
           "text": "Blankning: Citadel Advisors har ökat sin korta position i Volvo Cars från 0,52 till 0,60 % (positionsdatum 18 december enligt FI:s register) – samma dag som fabriksaffärerna med Geely offentliggjordes. Citadel är nu näst största publika blankare efter BlackRock (0,92 %). FI visar bara en ny rad när en position korsar ett tiondels steg, så den exakta nivån inom steget syns inte."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Blankning: Citadel Advisors har dragit ned sin korta position i Volvo Cars något, från 0,60 till 0,59 % (positionsdatum 21 december enligt FI:s register), alltså strax under 0,6-steget igen efter ökningen den 18 december. En liten justering snarare än ett nytt besked. FI visar bara en ny rad när en position korsar ett tiondels steg."
         }
       ],
       "links": [
