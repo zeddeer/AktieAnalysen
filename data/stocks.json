@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "stocks": [
     {
       "id": "electrolux",
@@ -1096,7 +1096,7 @@
       "sector": "Hälsovård · Läkemedel",
       "stance": "positiv",
       "risk": "medel",
-      "thesis": "Lönsamt läkemedelsbolag med 4,4 mdr SEK i kassan, växande produktförsäljning och royalties från USA. FDA sa nej till Oclaiz för tredje gången (18 dec) – åter på grund av en extern tillverkare – och bolaget byter nu till en amerikansk tillverkare inför en ny ansökan.",
+      "thesis": "Lönsamt läkemedelsbolag med 4,4 mdr SEK i kassan, växande produktförsäljning och royalties från USA. FDA sa nej till Oclaiz för tredje gången (18 dec) på grund av en extern tillverkare; en uppdaterad ansökan med en amerikansk tillverkare lämnades in redan 22 december.",
       "summary": "Camurus levererade ett starkt tredje kvartal: intäkterna steg 28 % till 724 MSEK och rörelseresultatet 40 % till 322 MSEK, trots att inga milstolpsintäkter kom in. Produktförsäljningen nådde rekordhöga 582 MSEK och Brixadi-royaltyn från USA steg 23 % till 137 MSEK. Bolaget räknar med att hamna i den övre halvan av prognosen på 2,6–2,9 mdr SEK i intäkter och 0,9–1,2 mdr SEK i rörelseresultat, och Q4 får en milstolpe på 15 MUSD från Brixadi. Kassan har växt till 4,4 mdr SEK. Den 18 december kom ett tredje avslag (complete response letter) från FDA för Oclaiz (CAM2029) mot akromegali. Skälet är återigen olösta inspektionsanmärkningar hos den europeiska kontraktstillverkaren; FDA hade inga invändningar mot effekt, säkerhet eller produktkvalitet. Camurus har redan lämnat in underlag för att i stället använda en amerikansk tillverkare (inklusive bioekvivalensdata), men det granskades inte i denna omgång. En uppdaterad ansökan ska lämnas inom kort och granskningstiden blir två eller sex månader beroende på hur FDA klassar den – ett godkännande i USA skjuts alltså in i 2027. Produkten, som heter Oczyesa utanför USA, är godkänd i EU, Storbritannien, Australien och Kanada. Nästa stora besked är SORENTO-studien (CAM2029 mot GEP-NET) under Q1 2027.",
       "keyFigures": [
         {
@@ -1175,7 +1175,7 @@
         "Blankningen ligger kring 4,2 %."
       ],
       "watch": [
-        "När den uppdaterade Oclaiz-ansökan lämnas in och om FDA ger två eller sex månaders granskning (nytt måldatum).",
+        "FDA:s klassning av den uppdaterade Oclaiz-ansökan (inlämnad 22 dec): två eller sex månaders granskning räknat från inlämningen, och nytt måldatum (PDUFA) när ansökan accepterats.",
         "Kursreaktionen och analytikernas riktkursjusteringar efter avslaget.",
         "SORENTO fas 3 (CAM2029 mot GEP-NET) – resultat väntas Q1 2027; Danske Bank ser 25–30 % kursuppsida vid positivt utfall.",
         "Brixadi-royaltyns tillväxttakt i Q4 – planar den ut?",
@@ -1287,6 +1287,10 @@
         {
           "date": "2026-12-21",
           "text": "FDA har för tredje gången sagt nej till Oclaiz (CAM2029) mot akromegali – beskedet kom fredag 18 december. Skälet är olösta inspektionsanmärkningar hos den europeiska kontraktstillverkaren; inga invändningar mot effekt, säkerhet eller kvalitet. Camurus har redan bytt till en amerikansk tillverkare (underlaget granskades inte i denna omgång) och lämnar in en uppdaterad ansökan inom kort, med två eller sex månaders granskning. Aktien stängde på 826 kr före beskedet. Det är ett bakslag för USA-lanseringen, men kärnaffären och kassan påverkas inte och problemet gäller fortfarande tillverkningen, inte läkemedlet – hållningen står kvar som positiv med medelrisk. Camurus tas samtidigt in i Stoxx Europe 600 från i dag."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Camurus lämnade 22 december in en uppdaterad ansökan till FDA för Oclaiz (CAM2029) mot akromegali, bara fyra dagar efter avslaget (meddelat 23 dec). Ansökan bygger på kompletteringarna från 30 november och 2 december med den nya amerikanska kontraktstillverkaren, inklusive bioekvivalensdata, och bolaget anger inga andra väsentliga ändringar. FDA sätter ett nytt måldatum när ansökan accepterats; granskningen tar två eller sex månader från inlämningen beroende på hur FDA klassar den. Snabbt agerande som håller tidsförlusten nere – med två månaders granskning kan beskedet komma kring slutet av februari. Hållningen står kvar som positiv."
         }
       ],
       "links": [
@@ -1304,10 +1308,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "RTTNews – Camurus: FDA issues CRL for CAM2029 (21 dec 2026)",
-          "url": "https://rttnews.com/3724565/camurus-fda-issues-crl-for-nda-for-cam2029-to-submit-updated-application-shortly.aspx"
-        },
         {
           "title": "Reuters/Yahoo – US FDA declines to approve Camurus' drug again (18 dec 2026)",
           "url": "https://finance.yahoo.com/healthcare/articles/us-fda-declines-approve-camurus-235402983.html"
@@ -1335,6 +1335,10 @@
         {
           "title": "Camurus presenterar på Jefferies Global Healthcare Conference (Inderes, 11 nov 2026)",
           "url": "https://www.inderes.fi/en/releases/camurus-ab-camurus-to-present-at-jefferies-global-healthcare-conference-2"
+        },
+        {
+          "title": "MFN – Camurus har lämnat in uppdaterad ansökan till FDA för CAM2029 (23 dec 2026)",
+          "url": "https://mfn.se/all/a/camurus/camurus-ab-camurus-har-lamnat-in-uppdaterad-ansokan-till-fda-for-cam2029-for-akromegali-i-usa-5113d18a"
         }
       ]
     },
@@ -1935,7 +1939,7 @@
         "Ingen utdelning."
       ],
       "watch": [
-        "Extrastämman om försäljningen av Chengdu och 75 % av Gent till Geely (datum ej meddelat) – närståendeaffär där Geely är huvudägare.",
+        "Extrastämman 18 januari 2027 om försäljningen av Chengdu-fabriken till Geely – Geely-bolagens aktier (cirka 79 %) räknas inte, så övriga aktieägare avgör med enkel majoritet. Gent ingår inte i stämmans beslut.",
         "Kassaflödet i Q4 – vänder det när lagret och EX60-produktionen normaliseras?",
         "EX60-leveranser per kvartal mot orderboken på över 50 000 bilar.",
         "Effekten av sparpaketet och omstruktureringskostnaden på cirka 600 MSEK i Q4.",
@@ -1945,12 +1949,12 @@
       ],
       "events": [
         {
-          "date": "2027-02-04",
-          "label": "Bokslutskommuniké 2026"
+          "date": "2027-01-18",
+          "label": "Extrastämma om försäljningen av Chengdu-fabriken till Geely (avstämningsdag 8 jan)"
         },
         {
-          "date": "",
-          "label": "Extrastämma om fabriksaffärerna med Geely (datum ej meddelat)"
+          "date": "2027-02-04",
+          "label": "Bokslutskommuniké 2026"
         }
       ],
       "analysts": {
@@ -2060,6 +2064,10 @@
         {
           "date": "2026-12-23",
           "text": "Blankning: Citadel Advisors har dragit ned sin korta position i Volvo Cars något, från 0,60 till 0,59 % (positionsdatum 21 december enligt FI:s register), alltså strax under 0,6-steget igen efter ökningen den 18 december. En liten justering snarare än ett nytt besked. FI visar bara en ny rad när en position korsar ett tiondels steg."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Kallelse till extrastämma 18 januari 2027 i Göteborg (avstämningsdag 8 januari). Stämman ska bara godkänna försäljningen av Chengdu-fabriken till Geely Auto-bolaget Zhejiang Haoqing för cirka 1,43 mdr yuan (≈ 2,25 mdr kr); Gent-affären ingår inte. Eftersom det är en närståendeaffär räknas inte aktier som ägs av Geely-sfären (cirka 79 %), och EY har bedömt priset som skäligt. Volvo Cars väntar sig inget nettokassatillskott, eftersom pengarna går tillbaka till Geely-bolag via avtal om fortsatt produktion. Affären stärker alltså inte kassan – hållningen står kvar som negativ."
         }
       ],
       "links": [
@@ -2073,10 +2081,6 @@
         }
       ],
       "sources": [
-        {
-          "title": "Börskollen – Analytikerkåren 16 dec 2026 (HSBC sänker Volvo Cars)",
-          "url": "https://www.borskollen.se/nyheter/27/analytikerkaren-har-ar-aktierna-vi-satter-kop-och-salj-pa-idag-1797426001"
-        },
         {
           "title": "Evertiq – Volvo Cars confirms talks over Ghent and Chengdu plants (15 dec 2026)",
           "url": "https://evertiq.com/news/2026-12-15-volvo-cars-confirms-talks-over-ghent-and-chengdu-plants"
@@ -2104,6 +2108,10 @@
         {
           "title": "Placera – Volvo Cars vänder till förlust (2026-10-23)",
           "url": "https://www.placera.se/nyheter/volvo-cars-vander-till-forlust-omsattningen-rasar-2026-10-23"
+        },
+        {
+          "title": "MFN – Notice of extraordinary general meeting in Volvo Car AB (publ) (dec 2026)",
+          "url": "https://mfn.se/all/a/volvo-car/notice-of-extraordinary-general-meeting-in-volvo-car-ab-publ-7878104d"
         }
       ]
     },
