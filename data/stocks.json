@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "stocks": [
     {
       "id": "electrolux",
@@ -1792,6 +1792,10 @@
         {
           "date": "2026-12-23",
           "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB igen, från 1,18 till 1,09 % (positionsdatum 21 december enligt FI:s register). Positionen har nu sjunkit varje vecka i december, från 1,49 % den 26 november. Citadel är fortfarande en av flera publika blankare kring 1 % (Samlyn 2,49 %, Arrowstreet 1,99 %, WorldQuant 1,10 %). FI visar bara en ny rad när en position korsar ett tiondels steg, så den exakta nivån inom steget syns inte."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Blankning: Citadel Advisors har minskat sin korta position i SBB igen, från 1,09 till 0,98 % (positionsdatum 29 december enligt FI:s register) – första gången under 1 % och den femte minskningen i rad sedan 1,49 % den 26 november. Citadel är nu femte största publika blankare efter Samlyn (2,49 %), Arrowstreet (1,99 %), WorldQuant (1,16 %, ökad 29 dec) och Brooklands (1,02 %). FI visar bara en ny rad när en position korsar ett tiondels steg, så den exakta nivån inom steget syns inte."
         }
       ],
       "links": [
